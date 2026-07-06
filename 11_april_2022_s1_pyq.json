@@ -1,0 +1,505 @@
+[
+  {
+    "question": "In a certain language, CHHAPAK is coded as DJKEUGR. How will MALANGA be coded?",
+    "options": ["A) NCEOSMC", "B) NCOCSMC", "C) NCOESMH", "D) NCOCMSC"],
+    "answer": "C"
+  },
+  {
+    "question": "Amit, Gaurav, Hatim, Varun, Yukti and Zaid are sitting in a straight line facing north. Gaurav is fourth to the left of Amit. Yukti is at one corner. Hatim is fourth to the left of Yukti. Zaid is third to the right of Gaurav. Who is sitting second to the left of Zaid?",
+    "options": ["A) Varun", "B) Yukti", "C) Hatim", "D) Amit"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the correct combination of mathematical signs to balance: 60*48*36*6*15*53",
+    "options": ["A) +, ÷, –, ×, =", "B) +, ÷, ×, –, =", "C) ÷, +, ×, –, =", "D) ×, ÷, +, –, ="],
+    "answer": "A"
+  },
+  {
+    "question": "Which number replaces the question mark in the series: 237, 196, 155, 114, ?",
+    "options": ["A) 47", "B) 98", "C) 73", "D) 64"],
+    "answer": "C"
+  },
+  {
+    "question": "Complete the series: Z_C_LZ_C_L_X_VL_ _ _V",
+    "options": ["A) L, X, V, X, V, Z, C, Z, X, C", "B) X, Z, L, X, V, Z, C, C, C, L", "C) L, X, C, X, V, C, Z, C, Z, C", "D) L, X, V, V, X, C, C, X, Z, Z"],
+    "answer": "C"
+  },
+  {
+    "question": "If @ = addition, % = multiplication, $ = division, # = subtraction, find value of: 29 @ 128 $ 16 % 7 # 22",
+    "options": ["A) 58", "B) 47", "C) 63", "D) 23"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the option in which the given figure is embedded (rotation not allowed).",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "C"
+  },
+  {
+    "question": "Paper folding and cutting sequence shown. How would paper look when unfolded?",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "B"
+  },
+  {
+    "question": "Statements: All flowers are beautiful. Vaidehi is beautiful. Conclusions: I. Vaidehi is a flower. II. Some beautiful are flowers.",
+    "options": ["A) Only II", "B) Either I or II", "C) Only I", "D) Both I and II"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the correct water image of DFNZSR.",
+    "options": ["A) FDNZSR", "B) DFZNSR", "C) DFNZRS", "D) DFNZSR"],
+    "answer": "C"
+  },
+  {
+    "question": "Arrange words in dictionary order: Petitionary, Petitioning, Petition, Petitioners, Petitioned.",
+    "options": ["A) 1,2,3,4,5", "B) 4,1,2,3,5", "C) 3,1,5,4,2", "D) 3,1,4,5,2"],
+    "answer": "D"
+  },
+  {
+    "question": "BACTERIA : EXFWBUFX :: WOUNDS : ?",
+    "options": ["A) ZLRQGV", "B) YLRQFV", "C) ZLSQFW", "D) ZRXQGV"],
+    "answer": "D"
+  },
+  {
+    "question": "Pattern puzzle: 48,18,14,42,8,63,15,9,45,21,56,?,17,51,8. Find ?",
+    "options": ["A) 21", "B) 18", "C) 19", "D) 17"],
+    "answer": "C"
+  },
+  {
+    "question": "Series: TSF, RPJ, PMN, NJR, ?",
+    "options": ["A) JFV", "B) KGU", "C) LGN", "D) LGV"],
+    "answer": "B"
+  },
+  {
+    "question": "Code: CROWD = 23415924, TRHICK = 162491997. How will FRUGAL be coded?",
+    "options": ["A) 1226761821", "B) 1521012291", "C) 1512021921", "D) 1221021186"],
+    "answer": "C"
+  },
+  {
+    "question": "Saloni is daughter of only son of Kartik. Nirupama is mother of Deepak. Yamini’s son Ankit is married to Nirupama. Kartik is paternal grandfather of Deepak. How is Kartik related to Ankit?",
+    "options": ["A) Brother", "B) Paternal uncle", "C) Son", "D) Father"],
+    "answer": "B"
+  },
+  {
+    "question": "Dice with faces H,h,I,@,%,$. Two positions shown. Which face is opposite H?",
+    "options": ["A) $", "B) %", "C) h", "D) @"],
+    "answer": "A"
+  },
+  {
+    "question": "223 : 350 :: 519 : ?",
+    "options": ["A) 736", "B) 645", "C) 687", "D) 654"],
+    "answer": "C"
+  },
+  {
+    "question": "Four letter-clusters given. Pick the odd one out.",
+    "options": ["A) SPK", "B) JGT", "C) PMN", "D) GTQ"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the figure that replaces the question mark in the series.",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "D"
+  },
+  {
+    "question": "Code: 6219 = 'Sachin is a cricketer', 2646 = 'He played from Mumbai'. Which is code for 'Mumbai is very famous'?",
+    "options": ["A) 7945", "B) 6246", "C) 6285", "D) 2458"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the set of classes best illustrated by Venn diagram.",
+    "options": ["A) Fathers, Brothers, Males", "B) Grandfathers, Fathers, Males", "C) Literates, Engineers, Farmers", "D) Mothers, Aunts, Doctors"],
+    "answer": "B"
+  },
+  {
+    "question": "Gaurav exits from backdoor of north-facing house, walks 25 m, left 36 m, left 47 m, left 36 m. How far and in which direction from house?",
+    "options": ["A) 22 m North", "B) 11 m North", "C) 22 m South", "D) 11 m South"],
+    "answer": "B"
+  },
+  {
+    "question": "Mohit bought 3 pens + 6 notebooks for ₹180. Sudesh bought 5 pens + 2 notebooks for ₹116. How much did Mohit spend on notebooks?",
+    "options": ["A) ₹84", "B) ₹138", "C) ₹122", "D) ₹115"],
+    "answer": "A"
+  },
+  {
+    "question": "Series: 5, 18, 70, 278, ?",
+    "options": ["A) 328", "B) 298", "C) 1110", "D) 592"],
+    "answer": "C"
+  },
+  {
+    "question": "The numerical taxonomy of plants is based on which of the following?",
+    "options": ["A) All observable characteristics", "B) Chemical constituents", "C) Structure", "D) Chromosome number"],
+    "answer": "A"
+  },
+  {
+    "question": "On which day was the National Emblem of India adopted?",
+    "options": ["A) 15th August 1952", "B) 26th January 1950", "C) 15th August 1947", "D) 26th January 1959"],
+    "answer": "B"
+  },
+  {
+    "question": "Who became the Chief Minister of Uttarakhand in March 2021?",
+    "options": ["A) Madan Kaushik", "B) Tirath Singh Rawat", "C) BC Khanduri", "D) Dhan Singh Rawat"],
+    "answer": "B"
+  },
+  {
+    "question": "The allocation towards health and well-being was increased by ______ over the previous year in Union Budget 2021-22.",
+    "options": ["A) 125%", "B) 100%", "C) 140%", "D) 137%"],
+    "answer": "A"
+  },
+  {
+    "question": "Who is the author of the book ‘The Secret of the Veda’?",
+    "options": ["A) Sri Aurobindo", "B) Annie Besant", "C) Swami Vivekananda", "D) J Krishnamurti"],
+    "answer": "A"
+  },
+  {
+    "question": "Pneumatophores are specialised _____ in hydrophytes.",
+    "options": ["A) seeds", "B) roots", "C) fruits", "D) flowers"],
+    "answer": "B"
+  },
+  {
+    "question": "Which day is celebrated as ‘World Water Day’?",
+    "options": ["A) 22 March", "B) 29 March", "C) 18 February", "D) 5 April"],
+    "answer": "A"
+  },
+  {
+    "question": "Which Rajput ruler defeated Muhammad Ghori in the First Battle of Tarain (1191 AD)?",
+    "options": ["A) Rana Kumbha", "B) Maldeo Rathore", "C) Prithviraj Chauhan", "D) Bappa Rawal"],
+    "answer": "C"
+  },
+  {
+    "question": "In which year was the Lotteries Regulation Act passed?",
+    "options": ["A) 1998", "B) 1993", "C) 1999", "D) 1991"],
+    "answer": "B"
+  },
+  {
+    "question": "A Ghatam is a _______.",
+    "options": ["A) Large earthenware pot used as percussion instrument", "B) Small handheld drum", "C) Wind instrument", "D) Percussion instrument made of leather and jackwood"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is an Indirect Tax in India?",
+    "options": ["A) Goods and Services Tax", "B) Income Tax", "C) Corporation Tax", "D) Capital Gains Tax"],
+    "answer": "A"
+  },
+  {
+    "question": "Tribes of Nicobar Islands pay respects to departed soul during the ________.",
+    "options": ["A) Ossuary Feast", "B) Jagaddhatri Puja", "C) Ganjan Festival", "D) Kalpataru Utsav"],
+    "answer": "A"
+  },
+  {
+    "question": "Which statements are correct about GDP?",
+    "options": ["A) Only II and III", "B) I, II and III", "C) Only I and III", "D) Only II"],
+    "answer": "B"
+  },
+  {
+    "question": "______ was an important port city in ancient India.",
+    "options": ["A) Tamralipti", "B) Shravasti", "C) Ahichhatra", "D) Champa"],
+    "answer": "A"
+  },
+  {
+    "question": "______ is reducing the degree or intensity of pollution.",
+    "options": ["A) Abatement", "B) Aerosol", "C) Absorption", "D) Aeration"],
+    "answer": "A"
+  },
+  {
+    "question": "Which team won the Indian Super League 2020-21?",
+    "options": ["A) Kerala Blasters FC", "B) North East United FC", "C) ATK Mohun Bagan", "D) Mumbai City FC"],
+    "answer": "D"
+  },
+  {
+    "question": "Antonio Lopez Habas was coach of which ISL team in 2020-21?",
+    "options": ["A) ATK Mohun Bagan", "B) Kerala Blasters", "C) FC Goa", "D) SC East Bengal"],
+    "answer": "A"
+  },
+  {
+    "question": "Which mountain is also known as the White Mountain?",
+    "options": ["A) Cho Oyu", "B) Makalu", "C) Dhaulagiri I", "D) Lhotse"],
+    "answer": "C"
+  },
+  {
+    "question": "The ‘Ring of Fire’ is associated with which ocean?",
+    "options": ["A) Arctic", "B) Atlantic", "C) Indian", "D) Pacific"],
+    "answer": "D"
+  },
+  {
+    "question": "Which Amendment added a new fundamental duty under Article 51-A?",
+    "options": ["A) 85th Amendment Act, 2001", "B) 86th Amendment Act, 2002", "C) 88th Amendment Act, 2003", "D) 87th Amendment Act, 2003"],
+    "answer": "B"
+  },
+  {
+    "question": "Theme for International Mother Earth Day 2021?",
+    "options": ["A) Restore our Earth", "B) Protect our Species", "C) Climate Action", "D) End Plastic Pollution"],
+    "answer": "A"
+  },
+  {
+    "question": "In which state/UT was election NOT held during March-April 2021?",
+    "options": ["A) Puducherry", "B) West Bengal", "C) Bihar", "D) Tamil Nadu"],
+    "answer": "C"
+  },
+  {
+    "question": "British East India Company captured Pondicherry from French in year ______.",
+    "options": ["A) 1761", "B) 1699", "C) 1674", "D) 1738"],
+    "answer": "A"
+  },
+  {
+    "question": "According to Ramsar Convention, World Wetlands Day is:",
+    "options": ["A) 18th March", "B) 15th January", "C) 2nd February", "D) 19th December"],
+    "answer": "C"
+  },
+  {
+    "question": "At least ______ of carbon dioxide fixation on earth is carried out by algae.",
+    "options": ["A) A quarter", "B) A half", "C) One-tenth", "D) One-third"],
+    "answer": "B"
+  },
+  {
+    "question": "A sold a mobile phone to B at a gain of 25% and B sold it to C at a loss of 10%. If C paid ₹5,625 for it, how much did A pay for the phone?",
+    "options": ["A) 5,000", "B) 4,800", "C) 4,500", "D) 5,100"],
+    "answer": "A"
+  },
+  {
+    "question": "Evaluate: sin²23° cos²67° sec²52° sin²38° / (cos²23° sin²67° cosec²52° cos²38°) + cosec²20° – tan²70°",
+    "options": ["A) 3", "B) 4", "C) 2", "D) 0"],
+    "answer": "C"
+  },
+  {
+    "question": "A motorboat speed = 20 km/h. Takes 30 min more to go 24 km upstream than downstream. If speed increased by 2 km/h, time for 39 km downstream + 30 km upstream?",
+    "options": ["A) 2h 40m", "B) 3h 10m", "C) 3h 40m", "D) 2h 50m"],
+    "answer": "B"
+  },
+  {
+    "question": "AB is diameter of circle with centre O. Tangent at A. C on circle, BC produced meets tangent at P. ∠APC = 62°. Find minor arc AC.",
+    "options": ["A) 56°", "B) 62°", "C) 28°", "D) 31°"],
+    "answer": "A"
+  },
+  {
+    "question": "A can finish work in 16 days, B in 12 days. They work together 4 days, then A leaves. B finishes rest. How many total days did B work?",
+    "options": ["A) 6", "B) 9", "C) 4", "D) 8"],
+    "answer": "D"
+  },
+  {
+    "question": "A solid cube of side 8 cm dropped into container (16×8×15 cm). Rise of water level?",
+    "options": ["A) 2 cm", "B) 6 cm", "C) 5 cm", "D) 4 cm"],
+    "answer": "D"
+  },
+  {
+    "question": "If x+6y=8 and xy=2, x>0, find x³+216y³.",
+    "options": ["A) 288", "B) 224", "C) 368", "D) 476"],
+    "answer": "A"
+  },
+  {
+    "question": "Bar graph shows exports of cars A and B (2014–2018). Ratio of exports of A in 2014+2017 to B in 2015+2016?",
+    "options": ["A) 10:9", "B) 5:6", "C) 11:10", "D) 3:2"],
+    "answer": "A"
+  },
+  {
+    "question": "In ΔABC, points P,Q,R on AB,BC,CA. BQ=PQ, QC=QR. If ∠BAC=75°, find ∠PQR.",
+    "options": ["A) 40°", "B) 30°", "C) 50°", "D) 75°"],
+    "answer": "C"
+  },
+  {
+    "question": "If 4sin²q = 3(1+cosq), 0°<q<90°, find (2tanq+4sinq–secq).",
+    "options": ["A) √3 – 15/4", "B) 15√3/4 – 1", "C) 15√3/3 + 1", "D) 4 – √3/15"],
+    "answer": "B"
+  },
+  {
+    "question": "Sides of right triangle: (x–1), (x–1), (x+3). Hypotenuse?",
+    "options": ["A) 6", "B) 10", "C) 12", "D) 7"],
+    "answer": "B"
+  },
+  {
+    "question": "Sum deposited 4 years at 10% CI annually. Difference between interest at end of 2 years and 4 years = ₹5,082. Find sum.",
+    "options": ["A) 20,000", "B) 25,500", "C) 50,820", "D) 10,164"],
+    "answer": "A"
+  },
+  {
+    "question": "Item costs ₹400. Sale discount x% + coupon 10%. Price after discounts = ₹216. Find x.",
+    "options": ["A) 25", "B) 40", "C) 30", "D) 35"],
+    "answer": "B"
+  },
+  {
+    "question": "Histogram shows cars 6–12 am. Ratio cars 6–8 am to 9–11 am?",
+    "options": ["A) 5:6", "B) 7:4", "C) 21:19", "D) 14:23"],
+    "answer": "C"
+  },
+  {
+    "question": "Pie chart shows family expenditure. Children Education (70°)+Transport (50°)+Rent (60°) as % of total?",
+    "options": ["A) 45%", "B) 55%", "C) 40%", "D) 50%"],
+    "answer": "B"
+  },
+  {
+    "question": "Find greatest number 23a68b divisible by 3 but not 9.",
+    "options": ["A) 238689", "B) 239685", "C) 239688", "D) 237687"],
+    "answer": "B"
+  },
+  {
+    "question": "Equilateral ΔABC inscribed in circle. D on minor arc BC, ∠CBD=40°. Find ∠BCD.",
+    "options": ["A) 30°", "B) 50°", "C) 20°", "D) 40°"],
+    "answer": "B"
+  },
+  {
+    "question": "Monthly incomes ratio A:B = 11:13, expenditures ratio = 9:11. Both save ₹4,000. Find difference in incomes.",
+    "options": ["A) 2,500", "B) 3,200", "C) 4,000", "D) 3,000"],
+    "answer": "B"
+  },
+  {
+    "question": "Average weight of P and 3 friends = 55 kg. P is 4 kg more than average of 3 friends. Find P’s weight.",
+    "options": ["A) 54", "B) 58", "C) 62", "D) 60"],
+    "answer": "B"
+  },
+  {
+    "question": "If x+y+3=0, find x³+y³–9xy+9.",
+    "options": ["A) –18", "B) –36", "C) 18", "D) 36"],
+    "answer": "B"
+  },
+  {
+    "question": "Histogram shows marks of 350 students. Ratio students scoring ≥140 to those scoring 60–120?",
+    "options": ["A) 110:137", "B) 9:11", "C) 11:9", "D) 137:110"],
+    "answer": "B"
+  },
+  {
+    "question": "Angle of elevation of unfinished tower top at 78 m distance = 30°. How much higher must tower be raised so angle = 60°?",
+    "options": ["A) 78√3", "B) 80", "C) 52√3", "D) 26√3"],
+    "answer": "C"
+  },
+  {
+    "question": "Evaluate: 372 ÷ 56 × 7 – 5 + 2",
+    "options": ["A) 58", "B) 95/98", "C) 143/2", "D) 93/98"],
+    "answer": "A"
+  },
+  {
+    "question": "LCM of two numbers = 56×HCF. Sum of HCF+LCM=1710. One number=240. Find other number.",
+    "options": ["A) 57", "B) 171", "C) 1680", "D) 210"],
+    "answer": "B"
+  },
+  {
+  "question": "Some students (only boys and girls) appeared for an Olympiad exam. 20% of the boys and 15% of the girls failed. The number of boys who passed was 70 more than the girls who passed. A total of 90 students failed. Find the number of students that appeared for the exam.",
+  "options": ["A) 420", "B) 400", "C) 500", "D) 350"],
+  "answer": "B"
+},
+  {
+    "question": "She handles all tasks efficiently. (Passive voice)",
+    "options": ["A) All tasks are being handled efficiently by her.", "B) All tasks were handled efficiently by her.", "C) All tasks have been handled efficiently by her.", "D) All tasks are handled efficiently by her."],
+    "answer": "D"
+  },
+  {
+    "question": "All weapons were surrendered by them. (Active voice)",
+    "options": ["A) They have surrendered all weapons.", "B) They surrendered all weapons.", "C) They had surrendered all weapons.", "D) They are surrendering all weapons."],
+    "answer": "B"
+  },
+  {
+    "question": "The authorities are assured the people that they will look into the matter. (Correct substitution)",
+    "options": ["A) Has assured", "B) Have assured", "C) Have been assured", "D) No substitution required"],
+    "answer": "B"
+  },
+  {
+    "question": "Antonym of 'Modest'.",
+    "options": ["A) Glum", "B) Sullen", "C) Unhappy", "D) Conceited"],
+    "answer": "D"
+  },
+  {
+    "question": "One-word substitute: The study of earthquakes.",
+    "options": ["A) Geology", "B) Geography", "C) Topography", "D) Seismology"],
+    "answer": "D"
+  },
+  {
+    "question": "A tigress has given birth to a cub in Ranthambore Tiger Reserve. (Correct substitution)",
+    "options": ["A) Is given births", "B) Was birthed", "C) Has give birth", "D) No substitution required"],
+    "answer": "D"
+  },
+  {
+    "question": "Meaning of idiom: Be hard up.",
+    "options": ["A) Unable to calculate", "B) Have very little money", "C) Difficulty climbing stairs", "D) Difficult to wake up early"],
+    "answer": "B"
+  },
+  {
+    "question": "Error in sentence: Every/curious child/ want to / rip open a toy.",
+    "options": ["A) Curious child", "B) Rip open a toy", "C) Every", "D) Want to"],
+    "answer": "D"
+  },
+  {
+    "question": "Error in sentence: It was/the very well-directed film/and we enjoyed it.",
+    "options": ["A) The very well-directed film", "B) No error", "C) And we enjoyed it", "D) It was"],
+    "answer": "A"
+  },
+  {
+    "question": "Incorrectly spelt word.",
+    "options": ["A) Tution", "B) Circuit", "C) Genuine", "D) Manners"],
+    "answer": "A"
+  },
+  {
+    "question": "Direct speech: He asked me when I had booked the flight tickets.",
+    "options": ["A) He said, 'When do you book the flight tickets?'", "B) He said, 'When did you book the flight tickets?'", "C) He said, 'When are you booking the flight tickets?'", "D) He said, 'When you had book the flight tickets?'"],
+    "answer": "B"
+  },
+  {
+    "question": "Error in sentence: If the economy fails/this year it reflect badly/on the government.",
+    "options": ["A) This year it reflect badly", "B) No error", "C) On the government", "D) If the economy fails"],
+    "answer": "A"
+  },
+  {
+    "question": "Fill in the blank: Enhanced efforts towards ______ sustained growth.",
+    "options": ["A) achieving", "B) to achieve", "C) achieved", "D) achieve"],
+    "answer": "A"
+  },
+  {
+    "question": "One-word substitute: To walk aimlessly.",
+    "options": ["A) Amble", "B) Crawl", "C) Sprint", "D) Slither"],
+    "answer": "A"
+  },
+  {
+    "question": "Synonym of 'Ostentatious'.",
+    "options": ["A) Showy", "B) Tasteful", "C) Sudden", "D) Quick"],
+    "answer": "A"
+  },
+  {
+    "question": "Meaning of idiom: In the same breath.",
+    "options": ["A) Try and hold breath", "B) Say two contradictory things at same time", "C) Get a foul smell", "D) Practice breathing exercises"],
+    "answer": "B"
+  },
+  {
+    "question": "Antonym of 'Raze'.",
+    "options": ["A) Build", "B) Ease", "C) Comfort", "D) Ruin"],
+    "answer": "A"
+  },
+  {
+    "question": "Synonym of 'Retaliate'.",
+    "options": ["A) Clap", "B) React", "C) Facilitate", "D) Rotate"],
+    "answer": "B"
+  },
+  {
+    "question": "Synonym of 'Avert'.",
+    "options": ["A) Permit", "B) Confront", "C) Face", "D) Prevent"],
+    "answer": "D"
+  },
+  {
+    "question": "Error in sentence: No one were/present when I/entered the hall.",
+    "options": ["A) No one were", "B) present when", "C) No error", "D) entered the hall"],
+    "answer": "A"
+  },
+  {
+    "question": "Passage blank (1): The rise in the Irrawaddy dolphin ______ in Chilika.",
+    "options": ["A) population", "B) clan", "C) natives", "D) inhabitants"],
+    "answer": "A"
+  },
+  {
+    "question": "Passage blank (2): Eviction of ______ fish enclosures.",
+    "options": ["A) unwarranted", "B) illegal", "C) illegitimate", "D) unconstitutional"],
+    "answer": "B"
+  },
+  {
+    "question": "Passage blank (3): Thousands of hectares made ______ free.",
+    "options": ["A) trespass", "B) confiscation", "C) intervention", "D) encroachment"],
+    "answer": "D"
+  },
+  {
+    "question": "Passage blank (4): ______, due to COVID-19 lockdown fewer tourist boats.",
+    "options": ["A) whereas", "B) moreover", "C) nevertheless", "D) however"],
+    "answer": "B"
+  },
+  {
+    "question": "Passage blank (5): Made it ______ for dolphins to move.",
+    "options": ["A) conducive", "B) hurtful", "C) detrimental", "D) disturbing"],
+    "answer": "A"
+  }
+
+
+  
+]

@@ -1,0 +1,483 @@
+[
+  {
+    "question": "Select the letter-cluster that can replace the question mark (?) in the series: KQG, JTK, HXO, ECS, ?",
+    "options": ["A) BIV", "B) AIW", "C) AHW", "D) BIX"],
+    "answer": "A"
+  },
+  {
+    "question": "Paper folding and cutting sequence shown. How would the paper look when unfolded?",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the correct mirror image of 5 G 7 N P Q 4 when mirror is placed on the right side.",
+    "options": ["A) Option A", "B) Option B", "C) Option C", "D) Option D"],
+    "answer": "B"
+  },
+  {
+    "question": "Study the pattern: 28 30 36 / 36 32 18 / 252 240 ?",
+    "options": ["A) 268", "B) 166", "C) 164", "D) 162"],
+    "answer": "D"
+  },
+  {
+    "question": "Four words given. Pick the odd one out.",
+    "options": ["A) Peace", "B) Non-violence", "C) Truth", "D) Hatred"],
+    "answer": "D"
+  },
+  {
+    "question": "Which Venn diagram best represents Police, Officers, Men?",
+    "options": ["A) Diagram A", "B) Diagram B", "C) Diagram C", "D) Diagram D"],
+    "answer": "C"
+  },
+  {
+    "question": "7 : 329 :: 9 : ?",
+    "options": ["A) 1029", "B) 728", "C) 711", "D) 743"],
+    "answer": "A"
+  },
+  {
+    "question": "Total age of Amit and Suvarna on 1 Jan 2015 = 61. Amit is 3 years younger. What was Suvarna’s age on 1 Jan 2010?",
+    "options": ["A) 27", "B) 24", "C) 29", "D) 32"],
+    "answer": "C"
+  },
+  {
+    "question": "Odd number-pair.",
+    "options": ["A) 35:1221", "B) 21:437", "C) 11:118", "D) 33:1085"],
+    "answer": "C"
+  },
+  {
+    "question": "Odd letter-cluster.",
+    "options": ["A) BGLQ", "B) OTYD", "C) KPUZ", "D) HMRV"],
+    "answer": "B"
+  },
+  {
+    "question": "Calendar : Date :: ?",
+    "options": ["A) Class : Group", "B) Weight : Kilogram", "C) Food : Vegetarian", "D) Clock : Time"],
+    "answer": "D"
+  },
+  {
+    "question": "Code: SERVANT = 192182211420. How will MAGNIFY be coded?",
+    "options": ["A) 1426693625", "B) 1316143522", "C) 1317143625", "D) 1417139625"],
+    "answer": "C"
+  },
+  {
+    "question": "Series: O, B, L, C, I, D, F, E, ?",
+    "options": ["A) K", "B) C", "C) H", "D) N"],
+    "answer": "C"
+  },
+  {
+    "question": "‘Beverages’ is related to ‘Tea’ :: ‘Medicine’ is related to ?",
+    "options": ["A) Doctor", "B) Hospital", "C) Analgesics", "D) Disease"],
+    "answer": "C"
+  },
+  {
+    "question": "Series: 87, 89, 92, 97, 104, 115, ?, 145",
+    "options": ["A) 125", "B) 128", "C) 133", "D) 132"],
+    "answer": "B"
+  },
+  {
+    "question": "Statements: All prizes are medals. Some prizes are certificates. Conclusions: I. Some certificates are prizes. II. Some medals are prizes. III. Some certificates are medals.",
+    "options": ["A) I and III", "B) II and III", "C) All I,II,III", "D) I and II"],
+    "answer": "D"
+  },
+  {
+    "question": "Code: DEPEND = EPHTJJ. How will TRAVEL be written?",
+    "options": ["A) MGWEWY", "B) NGYFWZ", "C) MGYEWZ", "D) MGZEXZ"],
+    "answer": "C"
+  },
+  {
+    "question": "Set: (11,165,209). Which matches?",
+    "options": ["A) (14,210,276)", "B) (17,245,323)", "C) (12,180,228)", "D) (15,225,275)"],
+    "answer": "A"
+  },
+  {
+    "question": "Which two signs and two numbers should be interchanged to make equation correct: 17+11–12×36÷6=80?",
+    "options": ["A) × and – ; 17 and 11", "B) + and – ; 6 and 12", "C) × and – ; 6 and 12", "D) × and – ; 17 and 12"],
+    "answer": "C"
+  },
+  {
+    "question": "Dictionary order: Isomer, Isoline, Isotope, Isolate, Isologs, Isonomy. Which comes third?",
+    "options": ["A) Isologs", "B) Isoline", "C) Isolate", "D) Isomer"],
+    "answer": "C"
+  },
+  {
+    "question": "If U+H×L–Q÷R–Y then how is L related to Y?",
+    "options": ["A) Mother’s brother", "B) Mother’s sister", "C) Sister", "D) Maternal grandmother"],
+    "answer": "A"
+  },
+  {
+    "question": "Last recognised king of Gupta Kingdom?",
+    "options": ["A) Samudragupta", "B) Bimbisara", "C) Ashoka", "D) Vishnugupta"],
+    "answer": "D"
+  },
+  {
+    "question": "In ______ economies, all productive resources are owned and controlled by government.",
+    "options": ["A) Dual", "B) Socialist", "C) Mixed", "D) Capitalist"],
+    "answer": "B"
+  },
+  {
+    "question": "Birth anniversary of ______ celebrated as International Nurses Day.",
+    "options": ["A) Florence Nightingale", "B) Alice Walker", "C) Clara Barton", "D) Mother Teresa"],
+    "answer": "A"
+  },
+  {
+    "question": "City located at mouth of Yangtze River?",
+    "options": ["A) Beijing", "B) Guangzhou", "C) Shanghai", "D) Lhasa"],
+    "answer": "C"
+  },
+  {
+    "question": "As of Dec 2019, largest crude oil supplier to India?",
+    "options": ["A) Iraq", "B) Saudi Arabia", "C) UAE", "D) Iran"],
+    "answer": "A"
+  },
+  {
+    "question": "Who publishes Economic Survey of India?",
+    "options": ["A) National Development Council", "B) Ministry of Finance", "C) Institute of Finance", "D) Indian Statistical Institute"],
+    "answer": "B"
+  },
+  {
+    "question": "Indian elected to International Narcotics Control Board in 2014, re-elected 2019?",
+    "options": ["A) Sudhir Rajkumar", "B) Jagjit Pavadia", "C) Syed Akbaruddin", "D) Yasmin Ali Haque"],
+    "answer": "B"
+  },
+  {
+    "question": "In Oct 2019, appointed secretary of BCCI?",
+    "options": ["A) Brijesh Patel", "B) Sourav Ganguly", "C) Jay Shah", "D) Jayesh George"],
+    "answer": "C"
+  },
+  {
+    "question": "1 horsepower ≈ ______ watts.",
+    "options": ["A) 746", "B) 764", "C) 647", "D) 674"],
+    "answer": "A"
+  },
+  {
+    "question": "Which country is NOT a member of SAARC?",
+    "options": ["A) Pakistan", "B) Nepal", "C) China", "D) Bhutan"],
+    "answer": "C"
+  },
+  {
+    "question": "The process of coating grooves or engravings in ornaments with coloured enamels is called _______.",
+    "options": ["A) Phulkari", "B) Zardozi", "C) Chikankari", "D) Meenakari"],
+    "answer": "D"
+  },
+  {
+    "question": "Who was the first Indian to receive the International Shooting Sport Federation (ISSF) Blue Cross?",
+    "options": ["A) Ronjan Sodhi", "B) Vijay Kumar", "C) Gagan Narang", "D) Abhinav Bindra"],
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following is NOT a part of the brain?",
+    "options": ["A) Medulla", "B) Thalamus", "C) Pons", "D) Pinna"],
+    "answer": "D"
+  },
+  {
+    "question": "As of January 2020, which of the following countries had NOT independently launched a human into space?",
+    "options": ["A) India", "B) USA", "C) Russia", "D) China"],
+    "answer": "A"
+  },
+  {
+    "question": "The first ruler of Magadha from the Haryanka dynasty was _______.",
+    "options": ["A) Ashoka", "B) Prasenajit", "C) Bimbisara", "D) Ajatashatru"],
+    "answer": "C"
+  },
+  {
+    "question": "The ____________ helps in equalizing the pressure on either side of the eardrum.",
+    "options": ["A) cochlear nerve", "B) malleus", "C) eustachian tube", "D) incus"],
+    "answer": "C"
+  },
+  {
+    "question": "Calcium sulfate dihydrate is commonly known as ________.",
+    "options": ["A) gypsum", "B) glass", "C) asbestos", "D) limestone"],
+    "answer": "A"
+  },
+  {
+    "question": "Who among the following was a famous ‘Qawwali’ singer?",
+    "options": ["A) Nazia Hassan", "B) Begum Akhtar", "C) Nusrat Fateh Ali Khan", "D) Bade Ghulam Ali Khan"],
+    "answer": "C"
+  },
+  {
+    "question": "_____________ became the Prime Minister of Bhutan in November 2018.",
+    "options": ["A) Lyonchhen Lotay Tshering", "B) Lyonchhen Jigme Thinley", "C) Lyonpo Sonam Tobgye", "D) Lyonpo Sangay Ngedup"],
+    "answer": "A"
+  },
+  {
+    "question": "_________, the world’s highest polo ground, is located in Pakistan.",
+    "options": ["A) Kasur", "B) Attock", "C) Shandur", "D) Okara"],
+    "answer": "C"
+  },
+  {
+    "question": "‘Kiribath’ is a rice dish from _______.",
+    "options": ["A) Myanmar", "B) Bhutan", "C) Nepal", "D) Sri Lanka"],
+    "answer": "D"
+  },
+  {
+    "question": "The Gupta rulers imposed a fine called _______ which was a plough tax paid by every cultivator owning a plough.",
+    "options": ["A) Hiranya", "B) Sulka", "C) Halivakara", "D) Kara"],
+    "answer": "C"
+  },
+  {
+    "question": "____________ is the largest city in Sri Lanka.",
+    "options": ["A) Colombo", "B) Negombo", "C) Kandy", "D) Jaffna"],
+    "answer": "A"
+  },
+  {
+    "question": "Hiuen Tsang, hailed as the prince of pilgrims, visited India during the reign of king _______.",
+    "options": ["A) Ashoka", "B) Vishnugupta", "C) Samudragupta", "D) Harsha"],
+    "answer": "D"
+  },
+  {
+    "question": "Lucifer is another name for the planet _______.",
+    "options": ["A) Jupiter", "B) Saturn", "C) Venus", "D) Mars"],
+    "answer": "C"
+  },
+  {
+    "question": "The average of five consecutive even numbers is M. If the next five even numbers are also included, the average of ten numbers will be:",
+    "options": ["A) M+5", "B) 11", "C) 10", "D) M+10"],
+    "answer": "A"
+  },
+  {
+    "question": "The value of 53 – 1 + 6 ÷ 22 × 2 is:",
+    "options": ["A) -1/3", "B) -1/12", "C) -19/8", "D) -9/8"],
+    "answer": "C"
+  },
+  {
+    "question": "(a+b–c+d)² – (a–b+c–d)² = ?",
+    "options": ["A) 4a(b+d–c)", "B) 2a(a+b–c)", "C) 2a(b+c–d)", "D) 4a(b–d+c)"],
+    "answer": "A"
+  },
+  {
+    "question": "If 2sinq – 8cos²q + 5 = 0, 0°<q<90°, then value of (tan2q + cosec²q)?",
+    "options": ["A) 33", "B) 4√3/3", "C) 2√3", "D) 53"],
+    "answer": "A"
+  },
+  {
+    "question": "Two racers run at 100 m/min and 120 m/min. Second takes 10 min less. Length of race?",
+    "options": ["A) 2 km", "B) 4 km", "C) 6 km", "D) 1 km"],
+    "answer": "B"
+  },
+  {
+    "question": "Income table given. How many employees have salary more than 4× other incomes?",
+    "options": ["A) 3", "B) 2", "C) 1", "D) 4"],
+    "answer": "A"
+  },
+  {
+    "question": "As per data, percentage of students who got ≥20 marks?",
+    "options": ["A) 14%", "B) 58%", "C) 54%", "D) 42%"],
+    "answer": "B"
+  },
+  {
+    "question": "Value of (tan30°+tan60°)/cos30°?",
+    "options": ["A) 1+√3", "B) 8/3", "C) √8/3", "D) 3+√3"],
+    "answer": "A"
+  },
+  {
+    "question": "Triangle PQR with PQ=8, PR=17. Find cotR.",
+    "options": ["A) 17/18", "B) 15/17", "C) 15/8", "D) 8/15"],
+    "answer": "C"
+  },
+  {
+    "question": "A can finish work in 20 days, B in 25. Both start, B leaves after 5 days. How many more days A takes?",
+    "options": ["A) 11", "B) 8", "C) 16", "D) 21"],
+    "answer": "A"
+  },
+  {
+    "question": "Curved surface area of hemisphere radius 7 cm?",
+    "options": ["A) 616 cm²", "B) 385 cm²", "C) 462 cm²", "D) 308 cm²"],
+    "answer": "B"
+  },
+  {
+    "question": "Value of given arithmetic expression?",
+    "options": ["A) 7", "B) 1/2", "C) 1/8", "D) 1/7"],
+    "answer": "A"
+  },
+  {
+    "question": "From table, how many patients in age group 40–60?",
+    "options": ["A) 45", "B) 29", "C) 6", "D) 16"],
+    "answer": "D"
+  },
+  {
+    "question": "School faculty data. Percentage in Science or Vocational?",
+    "options": ["A) 93%", "B) 50%", "C) 37.2%", "D) 25%"],
+    "answer": "C"
+  },
+  {
+    "question": "In ΔABC, AB=AC, ∠BAC=40°. Find ∠B.",
+    "options": ["A) 60°", "B) 40°", "C) 70°", "D) 50°"],
+    "answer": "C"
+  },
+  {
+    "question": "Replace * in 94×2357* divisible by 11.",
+    "options": ["A) 1", "B) 7", "C) 8", "D) 3"],
+    "answer": "B"
+  },
+  {
+    "question": "Two numbers ratio 5:7. First=20. Second=?",
+    "options": ["A) 8", "B) 22", "C) 28", "D) 18"],
+    "answer": "C"
+  },
+  {
+    "question": "Difference between 62% and 80% of number=198. Difference between 92% and 56%?",
+    "options": ["A) 1100", "B) 3564", "C) 396", "D) 360"],
+    "answer": "C"
+  },
+  {
+    "question": "AP bisects ∠BAC. AB=4, AC=6, BP=3. Find CP.",
+    "options": ["A) 3 cm", "B) 7 cm", "C) 5 cm", "D) 4.5 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "Dealer sold 6 machines for ₹63,000 with 5% profit. Price for 8 machines at 15% profit?",
+    "options": ["A) ₹88,200", "B) ₹69,300", "C) ₹92,000", "D) ₹92,400"],
+    "answer": "D"
+  },
+  {
+    "question": "AP, BP tangents to circle centre O. ∠APB=62°. Find ∠AQB.",
+    "options": ["A) 28°", "B) 118°", "C) 31°", "D) 59°"],
+    "answer": "C"
+  },
+  {
+    "question": "Value of (3³–27a²–2b)?",
+    "options": ["A) (9a²+2b–6–2ab)", "B) (9a²+2b+6+2ab)", "C) (9a²+2b+3+2ab)", "D) (9a²+2b–3–2ab)"],
+    "answer": "C"
+  },
+  {
+    "question": "Circle radius 5 cm. Chord at 3 cm from centre. Length of chord?",
+    "options": ["A) 3 cm", "B) 7 cm", "C) 8 cm", "D) 4 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "Goods marked for 40% profit. Discount 20%. Net profit percentage?",
+    "options": ["A) 12%", "B) 32%", "C) 30%", "D) 20%"],
+    "answer": "C"
+  },
+  {
+    "question": "SI on sum at 5% for 3 years=₹1200. CI for same sum, period, rate?",
+    "options": ["A) ₹1800", "B) ₹1261", "C) ₹820", "D) ₹1260"],
+    "answer": "B"
+  },
+  {
+    "question": "Incorrectly spelt word.",
+    "options": ["A) Patrner", "B) Pierce", "C) Piteous", "D) Pursue"],
+    "answer": "A"
+  },
+  {
+    "question": "Error in sentence: Deepa walked down the road slowly without looking anybody.",
+    "options": ["A) down the road", "B) slowly without", "C) looking anybody", "D) Deepa walked"],
+    "answer": "C"
+  },
+  {
+    "question": "Incorrectly spelt word.",
+    "options": ["A) Negligible", "B) Negotiaite", "C) Necessary", "D) Nuisance"],
+    "answer": "B"
+  },
+  {
+    "question": "Reported speech: She said to me, 'What time is your flight tomorrow?'",
+    "options": ["A) She asked me what time is my flight the next day.", "B) She asked me what time my flight will be the next day.", "C) She asked me what time my flight was the following day.", "D) She asked me that what time was my flight tomorrow."],
+    "answer": "C"
+  },
+  {
+    "question": "My shoes were worn out so I had to buy a new one. (Correct substitution)",
+    "options": ["A) a new ones", "B) new ones", "C) No improvement", "D) the new one’s"],
+    "answer": "B"
+  },
+  {
+    "question": "Meaning of idiom: Blow one’s own trumpet.",
+    "options": ["A) Follow others", "B) Praise oneself", "C) Condemn others", "D) Be self-reliant"],
+    "answer": "B"
+  },
+  {
+    "question": "Passage blank (1): Believe it ______ not, the first recorded watermelon harvest...",
+    "options": ["A) but", "B) or", "C) and", "D) if"],
+    "answer": "A"
+  },
+  {
+    "question": "Passage blank (2): The first recorded watermelon harvest ______ nearly 5000 years ago...",
+    "options": ["A) contained", "B) produced", "C) discovered", "D) occurred"],
+    "answer": "D"
+  },
+  {
+    "question": "Passage blank (3): ...and is ______ in Egyptian hieroglyphics...",
+    "options": ["A) depicted", "B) diverted", "C) distributed", "D) directed"],
+    "answer": "A"
+  },
+  {
+    "question": "Passage blank (4): ...on the walls of their ______ buildings.",
+    "options": ["A) obsolete", "B) outdated", "C) ancient", "D) elderly"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage blank (5): ...placed ______ the burial tombs of kings.",
+    "options": ["A) along", "B) with", "C) in", "D) after"],
+    "answer": "C"
+  },
+  {
+    "question": "One word substitution: A place where clothes are kept.",
+    "options": ["A) Coffin", "B) Wardrobe", "C) Hangar", "D) Shaft"],
+    "answer": "B"
+  },
+  {
+    "question": "Error in sentence: Everything that I like to eat are fattening.",
+    "options": ["A) Everything that", "B) I like", "C) are fattening", "D) to eat"],
+    "answer": "C"
+  },
+  {
+    "question": "Antonym of 'VIGILANT'.",
+    "options": ["A) Wary", "B) Rash", "C) Alert", "D) Cautious"],
+    "answer": "B"
+  },
+  {
+    "question": "Antonym of 'FLEXIBLE'.",
+    "options": ["A) Supple", "B) Stiff", "C) Stale", "D) Soft"],
+    "answer": "B"
+  },
+  {
+    "question": "The government has warned the traders not to ______ onions.",
+    "options": ["A) hoard", "B) combine", "C) gross", "D) bulk"],
+    "answer": "A"
+  },
+  {
+    "question": "Correct substitution: sing always when he is having a shower.",
+    "options": ["A) He always sings", "B) He always sing", "C) No improvement", "D) Always he is singing"],
+    "answer": "A"
+  },
+  {
+    "question": "Jumbled sentences: A. He then called... B. At first... C. Bheema... D. But when... Correct order?",
+    "options": ["A) BACD", "B) BDAC", "C) CDAB", "D) CBDA"],
+    "answer": "C"
+  },
+  {
+    "question": "Synonym of 'IMPLORE'.",
+    "options": ["A) Command", "B) Honour", "C) Plead", "D) Refuse"],
+    "answer": "C"
+  },
+  {
+    "question": "Jumbled sentences: A. Endurance... B. Strong personalities... C. Strength of character... D. Physical strength... Correct order?",
+    "options": ["A) CBAD", "B) BACD", "C) DACB", "D) DBCA"],
+    "answer": "A"
+  },
+  {
+    "question": "The students went to their ______ classes after the morning assembly.",
+    "options": ["A) respected", "B) respective", "C) respectable", "D) respectful"],
+    "answer": "B"
+  },
+  {
+    "question": "Passive voice: Martin drew a picture of the snow-capped mountains.",
+    "options": ["A) A picture... has been drawn by Martin.", "B) A picture... was drawn by Martin.", "C) A picture... is drawn by Martin.", "D) A picture... is being drawn by Martin."],
+    "answer": "B"
+  },
+  {
+    "question": "Meaning of idiom: Spill the beans.",
+    "options": ["A) Perform magic", "B) Work hard", "C) Waste money", "D) Give away a secret"],
+    "answer": "D"
+  },
+  {
+    "question": "One word substitution: A person very reserved in speech.",
+    "options": ["A) Confident", "B) Reticent", "C) Eloquent", "D) Adamant"],
+    "answer": "B"
+  },
+  {
+    "question": "Synonym of 'GLORIOUS'.",
+    "options": ["A) splendid", "B) unusual", "C) enormous", "D) gentle"],
+    "answer": "A"
+  }
+
+]

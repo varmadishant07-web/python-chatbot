@@ -1,0 +1,508 @@
+[
+  {
+    "question": "After interchanging × and +, 3 and 9, what will be the values of equation (I) and (II)? I. 7 × 9 – 8 ÷ 2 + 3 II. 4 × 9 – 3 + 8 ÷ 2",
+    "options": ["A) 0, 1", "B) –26, –29", "C) 6, 0", "D) 12, 13"],
+    "answer": "C"
+  },
+  {
+    "question": "In a certain code language, 'BEHOLD’ is written as 'BDEHLO' and 'INDEED' as 'DDEEIN'. How will 'COURSE' be written?",
+    "options": ["A) CEROSU", "B) CEORUS", "C) CEOSUR", "D) CEORSU"],
+    "answer": "D"
+  },
+  {
+    "question": "Library : Books :: Museum : ?",
+    "options": ["A) Building", "B) Artefacts", "C) People", "D) Gallery"],
+    "answer": "B"
+  },
+  {
+    "question": "Which number will replace the question mark (?) in the series: 382, 322, 272, 232, 202, ?",
+    "options": ["A) 168", "B) 150", "C) 182", "D) 132"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the option in which the given figure is embedded (rotation not allowed).",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the correct combination of mathematical signs to replace * and balance: 21 * 4 * 156 * 13 * 11 = 83",
+    "options": ["A) −, ÷, ×, +", "B) ×, +, ÷, −", "C) ×, −, ÷, +", "D) +, ÷, −, ×"],
+    "answer": "A"
+  },
+  {
+    "question": "Which letter-cluster will replace the question mark (?) in the series: PK, GT, XC, OL, ?",
+    "options": ["A) GT", "B) HS", "C) EV", "D) FU"],
+    "answer": "D"
+  },
+  {
+    "question": "Select the set in which the numbers are related in the same way as: (3, 14, 1), (4, 36, 2).",
+    "options": ["A) (8, 12, 2)", "B) (5, 81, 4)", "C) (7, 40, 3)", "D) (8, 260, 2)"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the correct combination of signs to balance: 12 * 24 * 4 * 2 * 60",
+    "options": ["A) +, ×, ÷, =", "B) −, ×, +, =", "C) +, ×, −, =", "D) +, ÷, ×, ="],
+    "answer": "C"
+  },
+  {
+    "question": "Three of the following four letter-clusters are alike. Pick the odd one out.",
+    "options": ["A) HGF", "B) RQP", "C) UVW", "D) LKJ"],
+    "answer": "C"
+  },
+  {
+    "question": "Phone : Talk :: Television : ?",
+    "options": ["A) Remote", "B) View", "C) Read", "D) Channel"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the cube that can be formed by folding the given sheet.",
+    "options": ["A) None", "B) Only A and B", "C) Only C and D", "D) Only A"],
+    "answer": "D"
+  },
+  {
+    "question": "Select the correct mirror image of BLZK541M when mirror is placed at PQ.",
+    "options": ["A) M ZK54 L1 B", "B) B ZK54ML1", "C) 1 LM B ZK54", "D) L LM B ZK54"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the figure that will replace the question mark (?) in the series.",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "C"
+  },
+  {
+    "question": "Statements: All cards are boxes. All boxes are torches. All torches are shoes. Conclusions: I. All shoes are torches. II. All torches are boxes. III. All boxes are cards. IV. All cards are shoes.",
+    "options": ["A) Only IV", "B) II and III", "C) I and II", "D) III"],
+    "answer": "A"
+  },
+  {
+    "question": "In a certain code language, FRUCTUS = 108, SPRINTER = 119. How will MASCULINE be coded?",
+    "options": ["A) 96", "B) 99", "C) 97", "D) 98"],
+    "answer": "C"
+  },
+  {
+    "question": "Statements: I. All W are S. II. No D is W. Conclusions: I. Some S are W. II. All S are D. III. No W is D.",
+    "options": ["A) Only III", "B) I and III", "C) I and II", "D) All"],
+    "answer": "B"
+  },
+  {
+    "question": "Series: NMRQ, NDZG, NUHW, NLPM, ?",
+    "options": ["A) NQRC", "B) NCXC", "C) NHMH", "D) MQRQ"],
+    "answer": "C"
+  },
+  {
+    "question": "Which figure should replace the question mark (?) if the series were to be continued?",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "B"
+  },
+  {
+    "question": "19 : 324 :: 25 : 576 :: 9 : ?",
+    "options": ["A) 16", "B) 64", "C) 88", "D) 72"],
+    "answer": "B"
+  },
+  {
+    "question": "After arranging the words (Popular, Population, Populace, Pope, Poppy) in dictionary order, which word is fifth?",
+    "options": ["A) Population", "B) Poppy", "C) Popular", "D) Populace"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the set in which the numbers are related in the same way as: (20, 6, 4), (24, 7, 5).",
+    "options": ["A) (65, 9, 4)", "B) (22, 5, 2)", "C) (40, 8, 5)", "D) (42, 7, 3)"],
+    "answer": "C"
+  },
+  {
+    "question": "A # B = A is sister of B; A @ B = A is daughter of B; A & B = A is husband of B; A % B = A is father of B. If A % B & C # D @ E, how is B related to E?",
+    "options": ["A) Brother", "B) Son-in-law", "C) Father", "D) Son"],
+    "answer": "B"
+  },
+  {
+    "question": "If A × B = A is brother of B, A – B = A is sister of B, A + B = A is father of B. Which expression shows P is paternal aunt of R?",
+    "options": ["A) P – Q × R", "B) P – Q + R", "C) P × Q + R", "D) P + Q – R"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the odd group of numbers.",
+    "options": ["A) (7 – 343 – 331)", "B) (6 – 216 – 206)", "C) (5 – 125 – 115)", "D) (4 – 64 – 54)"],
+    "answer": "A"
+  },
+  {
+    "question": "The term ‘Back-stick’ is used in which sport?",
+    "options": ["A) Basketball", "B) Badminton", "C) Hockey", "D) Volleyball"],
+    "answer": "C"
+  },
+  {
+    "question": "Which festival in Punjab commemorates the formation of the Khalsa Panth?",
+    "options": ["A) Lohri", "B) Hola Mohalla", "C) Teej", "D) Baisakhi"],
+    "answer": "D"
+  },
+  {
+    "question": "Theme of the second ‘International Day of Yoga’ in India?",
+    "options": ["A) Yoga for SDGs", "B) Yoga for Peace", "C) Yoga for Wellness", "D) Yoga for Heart"],
+    "answer": "C"
+  },
+  {
+    "question": "Chemical formula of quick lime is:",
+    "options": ["A) CaO", "B) CO2", "C) CaCO3", "D) Ca(OH)2"],
+    "answer": "A"
+  },
+  {
+    "question": "Unit of work done?",
+    "options": ["A) Watt", "B) Decibel", "C) Ampere", "D) Joule"],
+    "answer": "D"
+  },
+  {
+    "question": "Which site does NOT have a nuclear power plant?",
+    "options": ["A) Vijayawada", "B) Naraura", "C) Tarapur", "D) Rawat Bhata"],
+    "answer": "A"
+  },
+  {
+    "question": "The Ramakrishna Mission stressed the ideal of social service and ________ selfless action.",
+    "options": ["A) bhakti", "B) education", "C) salvation", "D) God"],
+    "answer": "A"
+  },
+  {
+    "question": "International Non-Violence Day is observed on:",
+    "options": ["A) 15 August", "B) 31 October", "C) 2 October", "D) 14 November"],
+    "answer": "C"
+  },
+  {
+    "question": "Which dynasty established the kingdom of Vijayanagara?",
+    "options": ["A) Sangama", "B) Nagama", "C) Soma", "D) Tuluva"],
+    "answer": "A"
+  },
+  {
+    "question": "When was ‘Vayudoot’ airline setup in India?",
+    "options": ["A) 1981", "B) 1991", "C) 1971", "D) 1969"],
+    "answer": "A"
+  },
+  {
+    "question": "Wearing away of landscape by water, wind and ice is called:",
+    "options": ["A) Weathering", "B) Erosion", "C) Metamorphosis", "D) Sedimentation"],
+    "answer": "B"
+  },
+  {
+    "question": "Who was appointed chairman of CBDT in June 2022?",
+    "options": ["A) Nitin Gupta", "B) Nidhi Chibber", "C) Ashish Jha", "D) M Jagadesh Kumar"],
+    "answer": "A"
+  },
+  {
+    "question": "Who is known as ‘Sarod Samrat’?",
+    "options": ["A) Pandit Ravishankar Prasad", "B) Aamir Ali Khan", "C) Amjad Ali Khan", "D) Kishan Mahara"],
+    "answer": "C"
+  },
+  {
+    "question": "Which is NOT a method of national income estimation?",
+    "options": ["A) Banking method", "B) Expenditure method", "C) Product method", "D) Income method"],
+    "answer": "A"
+  },
+  {
+    "question": "The term ‘Parliament’ refers to:",
+    "options": ["A) Rajya Sabha", "B) Lok Sabha", "C) State legislature", "D) National legislature"],
+    "answer": "D"
+  },
+  {
+    "question": "Which CM inaugurated a project to provide milk and eggs at anganwadis?",
+    "options": ["A) Andhra Pradesh", "B) Kerala", "C) Karnataka", "D) Tamil Nadu"],
+    "answer": "A"
+  },
+  {
+    "question": "‘Camel Protection and Development Policy’ announced by:",
+    "options": ["A) Rajasthan", "B) Punjab", "C) Gujarat", "D) Ladakh"],
+    "answer": "A"
+  },
+  {
+    "question": "Which President of India was also deputy chairman of Planning Commission?",
+    "options": ["A) V V Giri", "B) K R Narayanan", "C) R Venkataraman", "D) Pranab Mukherjee"],
+    "answer": "C"
+  },
+  {
+    "question": "In Golgi apparatus, the maturing face is:",
+    "options": ["A) spherical", "B) convex", "C) bi-concave", "D) concave"],
+    "answer": "D"
+  },
+  {
+    "question": "Raja Ram Mohan Roy founded Brahmo Sabha, later known as:",
+    "options": ["A) Dev Samaj", "B) Arya Samaj", "C) Brahmo School", "D) Brahmo Samaj"],
+    "answer": "D"
+  },
+  {
+    "question": "Which part of xylem tissue stores food?",
+    "options": ["A) Vessels", "B) Xylem fibres", "C) Xylem parenchyma", "D) Tracheids"],
+    "answer": "C"
+  },
+  {
+    "question": "Who won the Grammy in 2015 for ‘Winds of Samsara’?",
+    "options": ["A) Mano Murthy", "B) Raghu Dixit", "C) Subhashish Ghosh", "D) Ricky Kej"],
+    "answer": "D"
+  },
+  {
+    "question": "In which Indian state have Harappan cities NOT been found?",
+    "options": ["A) Uttarakhand", "B) Gujarat", "C) Rajasthan", "D) Haryana"],
+    "answer": "A"
+  },
+  {
+    "question": "Burning of coal is an example of:",
+    "options": ["A) decomposition", "B) double displacement", "C) combination", "D) displacement"],
+    "answer": "C"
+  },
+  {
+    "question": "The foremost right among rights to freedom is:",
+    "options": ["A) Right to life and liberty", "B) Preventive detention", "C) Freedom to assemble", "D) Freedom of speech and expression"],
+    "answer": "D"
+  },
+  {
+    "question": "A dishonest merchant sells goods at 12.5% loss but uses 28 g instead of 36 g. His profit/loss?",
+    "options": ["A) 6.25% loss", "B) 12.5% gain", "C) 18.75% gain", "D) 10.5% loss"],
+    "answer": "C"
+  },
+  {
+    "question": "HCF of two numbers is 12. Which can never be their LCM?",
+    "options": ["A) 72", "B) 60", "C) 90", "D) 84"],
+    "answer": "B"
+  },
+  {
+    "question": "Two circles touch externally at P. AB is a direct common tangent, ∠PAB = 40°. Find ∠ABP.",
+    "options": ["A) 45°", "B) 55°", "C) 50°", "D) 40°"],
+    "answer": "B"
+  },
+  {
+    "question": "Mean proportion of 169 and 144 is:",
+    "options": ["A) 156", "B) 147", "C) 126", "D) 165"],
+    "answer": "B"
+  },
+  {
+    "question": "Length and breadth of a rectangle increased by 8% and 5%. Percentage increase in area?",
+    "options": ["A) 13.4%", "B) 15.4%", "C) 12.4%", "D) 16.4%"],
+    "answer": "B"
+  },
+  {
+    "question": "Simplify cos45°/(sec30°+cosec30°).",
+    "options": ["A) (√2+√6)/8", "B) (√3/2 – √2/6)", "C) (√2–√6)/8", "D) (√3/2 – √2/2)"],
+    "answer": "A"
+  },
+  {
+    "question": "Which number divides (4915 – 1)?",
+    "options": ["A) 46", "B) 14", "C) 8", "D) 50"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following numbers is a divisor of (49power(15) – 1)?",
+    "options": ["A) 46", "B) 14", "C) 8", "D) 50"],
+    "answer": "A"
+  },
+  {
+    "question": "In a 1500 m race, Anil beats Bakul by 150 m and Bakul beats Charles by 75 m. By what distance does Anil beat Charles?",
+    "options": ["A) 217.50 m", "B) 200.15 m", "C) 293.50 m", "D) 313.75 m"],
+    "answer": "C"
+  },
+  {
+    "question": "₹2,500 invested for 8 years at simple interest amounted to ₹3,725. What was the rate of simple interest per annum?",
+    "options": ["A) 6%", "B) 6.125%", "C) 6.25%", "D) 5.875%"],
+    "answer": "C"
+  },
+  {
+    "question": "The table shows pages printed by 3 printers during 3 days. What is the average number of pages printed by printer Z?",
+    "options": ["A) 196", "B) 194", "C) 192", "D) 190"],
+    "answer": "B"
+  },
+  {
+    "question": "The batting average for 27 innings is 47 runs. Highest score exceeds lowest by 157 runs. Excluding these two innings, average of remaining 25 innings is 42 runs. Find highest score.",
+    "options": ["A) 176", "B) 188", "C) 186", "D) 174"],
+    "answer": "C"
+  },
+  {
+    "question": "P and Q can complete a project in 15 and 10 days. They work together for 2 days, then Q leaves. P completes the rest. In how many days was the work completed?",
+    "options": ["A) 11", "B) 12", "C) 13", "D) 10"],
+    "answer": "B"
+  },
+  {
+    "question": "Pie chart shows trucks sold by 8 companies (total 4000). Trucks sold by B, C, F and H is how much percent less than total?",
+    "options": ["A) 46%", "B) 22%", "C) 34%", "D) 14%"],
+    "answer": "C"
+  },
+  {
+    "question": "If x² – 5x + 1 = 0, then value of (x³ + x⁴ + x⁶)/(5x).",
+    "options": ["A) 30", "B) 25", "C) 23", "D) 28"],
+    "answer": "B"
+  },
+  {
+    "question": "In right-angled triangle PQR (∠Q = 90°), PR = 17, QR = 8, PQ = 15. If ∠RPQ = α, then sinα + cosα is:",
+    "options": ["A) 18/17", "B) 23/17", "C) 21/17", "D) 15/17"],
+    "answer": "C"
+  },
+  {
+    "question": "If (17³ + 7²) = 24(17 – 7) + k, find k.",
+    "options": ["A) 119", "B) 128", "C) 24", "D) 109"],
+    "answer": "B"
+  },
+  {
+    "question": "Circumference of two circles is 198 cm and 352 cm. What is the difference between their radii?",
+    "options": ["A) 45 cm", "B) 16.5 cm", "C) 49.5 cm", "D) 24.5 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "Radius of a circle is 10 cm. Angle made by chord AB at the centre is 60°. What is the length of this chord?",
+    "options": ["A) 40 cm", "B) 20 cm", "C) 30 cm", "D) 10 cm"],
+    "answer": "B"
+  },
+  {
+    "question": "How many spherical lead shots each of diameter 8.4 cm can be obtained from a rectangular solid of lead with dimensions 88 cm × 63 cm × 42 cm? (π = 22/7)",
+    "options": ["A) 920", "B) 750", "C) 650", "D) 860"],
+    "answer": "A"
+  },
+  {
+    "question": "The table shows spoons manufactured by five factories. What is the ratio of spoons manufactured by P to R?",
+    "options": ["A) 3:2", "B) 2:3", "C) 14:1", "D) 1:3"],
+    "answer": "B"
+  },
+  {
+    "question": "In triangle ABC, AB = 12 cm, AC = 10 cm, ∠BAC = 60°. Find BC.",
+    "options": ["A) 10 cm", "B) 7.13 cm", "C) 13.20 cm", "D) 11.13 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "The value of tan²θ + cot²θ − sec²θ cosec²θ is:",
+    "options": ["A) 2", "B) –2", "C) 0", "D) 1/2"],
+    "answer": "B"
+  },
+  {
+    "question": "Bar graph shows sales of books from six branches in 2018 and 2019. What is the ratio of total sales of branch 1 to branch 4?",
+    "options": ["A) 4:3", "B) 5:9", "C) 8:11", "D) 37:36"],
+    "answer": "C"
+  },
+  {
+    "question": "If (17³ – 7²)/40 = (17+7) + p, find p.",
+    "options": ["A) –119", "B) –129", "C) 119", "D) 129"],
+    "answer": "C"
+  },
+  {
+    "question": "Riya could not decide between discount of 30% or successive discounts of 25% and 5% on shopping of ₹3,840. What is the difference?",
+    "options": ["A) ₹44", "B) ₹48", "C) ₹42", "D) ₹46"],
+    "answer": "B"
+  },
+  {
+    "question": "Arrange sentences into a coherent paragraph: A. Extra water vapour condenses... B. Atmosphere stores 4% more vapour per 1°F... C. More water evaporates... D. Indication of climate change is heavier rainfall.",
+    "options": ["A) CBDA", "B) DCBA", "C) ACDB", "D) BCAD"],
+    "answer": "B"
+  },
+  {
+    "question": "Indirect form: She said, 'I am in no mood to work now.'",
+    "options": ["A) She said she has been in no mood to work then.", "B) She said she was is no mood to work now.", "C) She said she was in no mood to work then.", "D) She said she has been in no mood to work now."],
+    "answer": "C"
+  },
+  {
+    "question": "Passive form: Manu will tell her later.",
+    "options": ["A) She will be tell later by Manu.", "B) She will tell later by Manu.", "C) She will be told later by Manu.", "D) She will be tell later."],
+    "answer": "C"
+  },
+  {
+    "question": "Active form: Has the villa been occupied by them?",
+    "options": ["A) Did they occupied the villa?", "B) Had they occupied the villa?", "C) Have they occupied the villa?", "D) Do they occupied the villa?"],
+    "answer": "C"
+  },
+  {
+    "question": "In the sentence: 'The erroneous information spread rapidly across the nation and created a stir.' Identify the correctly spelt word.",
+    "options": ["A) erronous", "B) No error", "C) eronneous", "D) errauneous"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the most appropriate antonym of the word ‘SINKS’.",
+    "options": ["A) Floats", "B) Create", "C) Parade", "D) Strolling"],
+    "answer": "A"
+  },
+  {
+    "question": "The angles are equal, consequently the sides are ________.",
+    "options": ["A) equal", "B) unequal", "C) larger", "D) smaller"],
+    "answer": "A"
+  },
+  {
+    "question": "Meaning of idiom: Like a cakewalk.",
+    "options": ["A) Smooth surface", "B) Pleasant experience", "C) Easy task", "D) Active"],
+    "answer": "C"
+  },
+  {
+    "question": "After finishing high school, I plan to pursuing law. Select the correct substitution.",
+    "options": ["A) No substitution", "B) plan to pursue", "C) plan in pursue", "D) plan to pursuing"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the synonym of the word: Confusion.",
+    "options": ["A) Intrepidity", "B) Stagnation", "C) Perusal", "D) Commotion"],
+    "answer": "D"
+  },
+  {
+    "question": "Our guests arrived; they are sitting in the garden. Select the correct substitution.",
+    "options": ["A) shall arrive", "B) have arrived", "C) are arriving", "D) might arrive"],
+    "answer": "B"
+  },
+  {
+    "question": "During an earthquake, it is advised to take cover above a table to save your life. Identify the error.",
+    "options": ["A) cover above a table", "B) During an earthquake,", "C) it is advised to take", "D) to save your life."],
+    "answer": "A"
+  },
+  {
+    "question": "Select the incorrectly spelt word.",
+    "options": ["A) Finery", "B) Hiest", "C) Cringe", "D) Defer"],
+    "answer": "B"
+  },
+  {
+    "question": "Meaning of idiom: All eyes.",
+    "options": ["A) Watching with anger", "B) Watching eagerly", "C) Watching with no interest", "D) Not watching at all"],
+    "answer": "B"
+  },
+  {
+    "question": "He was looking into his book for the last two hours but couldn't find it. Select the correct substitution.",
+    "options": ["A) looking down on his book", "B) looking above his book", "C) looking for his book", "D) looking after his book"],
+    "answer": "C"
+  },
+  {
+    "question": "Ram was praised for his ______ leadership.",
+    "options": ["A) imaginary", "B) visionary", "C) magical", "D) broad"],
+    "answer": "B"
+  },
+  {
+    "question": "Pintu has been advised to reduce smoking by his family doctor. Select the correct substitution.",
+    "options": ["A) cut down", "B) less down", "C) lower down", "D) up down"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the antonym of the word: Rebellion.",
+    "options": ["A) Uprising", "B) Loyalty", "C) Sedition", "D) Allotment"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the antonym of the word: Hospitality.",
+    "options": ["A) Complaint", "B) Cordiality", "C) Coldness", "D) Wrathful"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the sentence with appropriate use of adverb of manner.",
+    "options": ["A) He done his work regularly.", "B) He has just done his work.", "C) He does his work carefully.", "D) He has done his work on my table."],
+    "answer": "C"
+  },
+  {
+    "question": "Digital India passage — Blank (1): Digital India can be the prime ______ behind making a reality of minimum government, maximum governance.",
+    "options": ["A) impact", "B) might", "C) factors", "D) force"],
+    "answer": "D"
+  },
+  {
+    "question": "Digital India passage — Blank (2): Such a transformation requires technology to be firmly ______ into government.",
+    "options": ["A) inserted", "B) embedded", "C) planted", "D) stuck"],
+    "answer": "B"
+  },
+  {
+    "question": "Digital India passage — Blank (3): Embedding technology into government ______ will do three things.",
+    "options": ["A) offices", "B) details", "C) processes", "D) hierarchies"],
+    "answer": "C"
+  },
+  {
+    "question": "Digital India passage — Blank (4): Transform lives of citizens especially those at the bottom of the ______ pyramid.",
+    "options": ["A) mythical", "B) proverbial", "C) hypothetical", "D) classified"],
+    "answer": "B"
+  },
+  {
+    "question": "Digital India passage — Blank (5): Large-scale ______ of technology through Digital India positions India to accelerate growth.",
+    "options": ["A) enhancement", "B) anticipation", "C) adaptation", "D) monitoring"],
+    "answer": "C"
+  }
+
+]

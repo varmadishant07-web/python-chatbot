@@ -1,0 +1,514 @@
+[
+  {
+    "question": "Select the option figure which is embedded in the given figure. (Rotation is NOT allowed).",
+    "options": ["1", "2", "3", "4"],
+    "answer": "2"
+  },
+  {
+    "question": "Select the option that represents the correct order of the given words as they would appear in an English dictionary. 1. Warriors 2. Warehouse 3. Warcraft 4. Warranty 5. Wardrobe 6. Wardenship",
+    "options": ["3,6,5,2,1,4", "3,5,6,2,1,4", "3,5,6,2,4,1", "3,6,5,2,4,1"],
+    "answer": "2"
+  },
+  {
+    "question": "Statements: Some desks are trays. Some trays are plates. Some plates are desks. Conclusions: I. All desks are plates. II. All plates are desks. III. Some plates are trays. IV. All trays are desks.",
+    "options": ["Only III follows", "Only IV follows", "Only II follows", "Only I follows"],
+    "answer": "1"
+  },
+  {
+    "question": "Skin : Touch :: Nose : ?",
+    "options": ["Smell", "Taste", "Nose ring", "Sweat"],
+    "answer": "1"
+  },
+  {
+    "question": "Ganesh was taking a walk with his mother’s brother’s father’s grand-daughter. Who was he walking with?",
+    "options": ["Daughter", "Mother", "Cousin", "Grand-daughter"],
+    "answer": "3"
+  },
+  {
+    "question": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+    "options": ["Option 1", "Option 2", "Option 3", "Option 4"],
+    "answer": "1"
+  },
+  {
+    "question": "Which of the following letter-clusters will replace the question mark (?) in the given series? UV, OY, IB, EE, ?",
+    "options": ["ZK", "AH", "BI", "BH"],
+    "answer": "2"
+  },
+  {
+    "question": "The second number in the given number-pairs is obtained by performing certain mathematical operation(s) on the first number. Find the odd number-pair.",
+    "options": ["20 : 11", "6 : 4", "15 : 9", "12 : 7"],
+    "answer": "2"
+  },
+  {
+    "question": "Select the figure that will replace the question mark (?) in the following figure series.",
+    "options": ["= 3 C 9", "3 9 = D", "= 3 C 9", "= 3 D 9"],
+    "answer": "1"
+  },
+  {
+    "question": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘1’.",
+    "options": ["6", "2", "3", "4"],
+    "answer": "2"
+  },
+  {
+    "question": "Select the set in which the numbers are related in the same way as are the numbers of the following sets. (55, 11, 25) (64, 16, 16)",
+    "options": ["(33,11,9)", "(33,11,22)", "(33,11,3)", "(33,11,10)"],
+    "answer": "2"
+  },
+  {
+    "question": "HMD : KOE :: BNQ : EPR :: ? : FLV",
+    "options": ["SJE", "UJC", "EJS", "CJU"],
+    "answer": "4"
+  },
+  {
+    "question": "Four letter-clusters have been given, out of which three are alike in some manner and one is different. Select the odd letter-cluster.",
+    "options": ["BFJN", "DHLP", "HJKP", "JNRV"],
+    "answer": "3"
+  },
+  {
+    "question": "5 : 45 :: 3 : 3 :: 6 : ?",
+    "options": ["90", "106", "110", "96"],
+    "answer": "1"
+  },
+  {
+    "question": "Which of the following numbers will replace the question mark (?) in the given series? 8, 15, 26, ?, 56, 75",
+    "options": ["39", "41", "35", "43"],
+    "answer": "2"
+  },
+  {
+    "question": "7183 : 3850 :: 6957 : ? :: 8972 : 5639",
+    "options": ["3426", "3624", "3246", "3642"],
+    "answer": "2"
+  },
+  {
+    "question": "Three different positions of the same dice are shown. Find the number on the face opposite the face showing ‘4’.",
+    "options": ["5", "6", "2", "3"],
+    "answer": "1"
+  },
+  {
+    "question": "625 : 5 :: 2560 : 8 :: 5000 : ?",
+    "options": ["9", "12", "10", "15"],
+    "answer": "3"
+  },
+  {
+    "question": "In a certain code language, ‘ASK’ is written as ‘62’ and ‘BYE’ as ‘64’. How will ‘CRY’ be written?",
+    "options": ["68", "72", "86", "92"],
+    "answer": "2"
+  },
+  {
+    "question": "256 * 4 * 9 * 3 * 14 = 51. Select the correct combination of mathematical signs.",
+    "options": ["× + − ÷", "÷ × − +", "× ÷ + −", "÷ − × +"],
+    "answer": "1"
+  },
+  {
+    "question": "Complete the letter-series: C L _ V E C _ _ W E C L O _ _ C _ O _ E",
+    "options": ["O L P X E L Y", "O L O Y E L Z", "O L O X F M Y", "O L O X E L Y"],
+    "answer": "4"
+  },
+  {
+    "question": "In a certain code language, ‘TABLE’ is coded as ELEAT and ‘SWING’ as GNLWS. How will ‘FRAME’ be coded?",
+    "options": ["EMERF", "EMDRF", "ERMDF", "MEDFR"],
+    "answer": "1"
+  },
+  {
+    "question": "Which two signs should be interchanged to make the equation correct? 588 ÷ 28 × 32 + 72 – 160 = 760",
+    "options": ["– and +", "÷ and –", "+ and ×", "÷ and +"],
+    "answer": "1"
+  },
+  {
+    "question": "The length of the badminton court for singles is:",
+    "options": ["13.44 m", "13.55 m", "14 m", "13.40 m"],
+    "answer": "1"
+  },
+  {
+    "question": "The length of the badminton court for singles is:",
+    "options": ["13.44 m", "13.55 m", "14 m", "13.40 m"],
+    "answer": "1"
+  },
+  {
+    "question": "Who is the Administrative Head of the Indian Audit and Accounts Department?",
+    "options": ["Accountant General", "Principal Accountant General", "Director General", "The Comptroller and Auditor General"],
+    "answer": "4"
+  },
+  {
+    "question": "Which of the following is the largest pan-India scheme to strengthen health care infrastructure?",
+    "options": ["LaQshya", "AB-PMJAY", "PM-ABHIM", "PM-MI"],
+    "answer": "3"
+  },
+  {
+    "question": "Which festival is associated with the term ‘ties of protection’?",
+    "options": ["Baisakhi", "Karwa Chauth", "Chhath Pooja", "Raksha Bandhan"],
+    "answer": "4"
+  },
+  {
+    "question": "In October 2021, 19-year-old ________ won the silver medal at the World Wrestling Championship.",
+    "options": ["Anshu Malik", "Seema Bisla", "Sanju Devi", "Sonam Malik"],
+    "answer": "1"
+  },
+  {
+    "question": "Which state emerged as the poorest as per the first-ever MPI prepared by Niti Aayog?",
+    "options": ["Bihar", "Madhya Pradesh", "Uttar Pradesh", "Mizoram"],
+    "answer": "1"
+  },
+  {
+    "question": "The consumption of fixed capital is also known as:",
+    "options": ["Depreciation", "Net investment", "Appreciation", "Gross investment"],
+    "answer": "1"
+  },
+  {
+    "question": "The ancient name of river Jhelum was:",
+    "options": ["Askini", "Parushni", "Vipash", "Vitasta"],
+    "answer": "4"
+  },
+  {
+    "question": "In Chola administration, ________ was the assembly in villages inhabited predominantly by Brahmanas.",
+    "options": ["Ur", "Khilya", "Nagaram", "Sabha"],
+    "answer": "4"
+  },
+  {
+    "question": "Which state is NOT a part of the Tapi Basin?",
+    "options": ["Rajasthan", "Maharashtra", "Gujarat", "Madhya Pradesh"],
+    "answer": "1"
+  },
+  {
+    "question": "Which element is used as a cooling medium for LHC and MRI superconducting magnets?",
+    "options": ["Neon", "Chlorine", "Argon", "Helium"],
+    "answer": "4"
+  },
+  {
+    "question": "Mrinalini Sarabhai was an exponent of which dance forms?",
+    "options": ["Bharatanatyam and Kathakali", "Odissi and Kathak", "Kuchipudi and Bharatanatyam", "Yakshagana"],
+    "answer": "1"
+  },
+  {
+    "question": "Bharatanatyam expresses South Indian religious themes and spiritual ideas of:",
+    "options": ["Sufism", "Shaivism", "Buddhism", "Jainism"],
+    "answer": "2"
+  },
+  {
+    "question": "Who among the following musicians is popular for mastery over Sitar?",
+    "options": ["Ali Akbar Khan", "Vilayat Khan", "Bahadur Khan", "Amjad Ali Khan"],
+    "answer": "2"
+  },
+  {
+    "question": "Which country hosted AFC Women’s Asia Cup Football–2022?",
+    "options": ["Japan", "Bangladesh", "India", "China"],
+    "answer": "3"
+  },
+  {
+    "question": "Ms. Bhakti Pradip Kulkarni was conferred with the Arjuna Award 2022 for which sport?",
+    "options": ["Table Tennis", "Chess", "Badminton", "Wrestling"],
+    "answer": "2"
+  },
+  {
+    "question": "Who was the founder of ‘Tiger Legion’ or ‘Free India Legion’?",
+    "options": ["Vinayak Damodar Savarkar", "Subhash Chandra Bose", "Sohan Singh Bhakhna", "Lala Hardayal"],
+    "answer": "2"
+  },
+  {
+    "question": "Name a reproductive strategy in which parasites take advantage of the care of other individuals.",
+    "options": ["Brood parasitism", "Sexual parasitism", "Klepto parasitism", "Competitive parasitism"],
+    "answer": "1"
+  },
+  {
+    "question": "Arrange states by tribal population (2011) in ascending order: MP, Maharashtra, Odisha.",
+    "options": ["C,B,A", "B,A,C", "C,A,B", "B,C,A"],
+    "answer": "2"
+  },
+  {
+    "question": "In which industrial policy was the investment limit for tiny industry increased to ₹2 lakh?",
+    "options": ["1977", "1991", "1980", "1956"],
+    "answer": "1"
+  },
+  {
+    "question": "Which scientist thought of the concept of steady state of the universe?",
+    "options": ["Harold Jeffrey", "Edwin Hubble", "Fred Hoyle", "Pierre-Simon Laplace"],
+    "answer": "3"
+  },
+  {
+    "question": "Match the columns: Chlorophyceae, Phaeophyceae, Rhodophyceae, Cyanophyceae.",
+    "options": ["i-b, ii-c, iii-a, iv-d", "i-b, ii-a, iii-d, iv-c", "i-d, ii-c, iii-b, iv-a", "i-a, ii-b, iii-c, iv-d"],
+    "answer": "2"
+  },
+  {
+    "question": "Ryotwari system of revenue collection in India was based on:",
+    "options": ["Smith’s theory of rent", "Ricardian theory of rent", "Malthusian theory of rent", "Marx’s theory of rent"],
+    "answer": "2"
+  },
+  {
+    "question": "Who received the Nobel Prize in 1901 for osmotic pressure in solutions?",
+    "options": ["Hermann Emil Fischer", "Jacobus Henricus van ’t Hoff", "Svante Arrhenius", "Henri Moissan"],
+    "answer": "2"
+  },
+  {
+    "question": "Which Articles of the Indian Constitution are related to citizenship?",
+    "options": ["15–21", "5–11", "2–4", "25–31"],
+    "answer": "2"
+  },
+  {
+    "question": "If A is 95% of B, then what percent of A is B?",
+    "options": ["110 3/19%", "104 7/19%", "108 17/19%", "105 5/19%"],
+    "answer": "3"
+  },
+  {
+    "question": "The marked price of mustard oil is 25% more than its cost price. At what percentage less than the marked price should it be sold to have no profit and no loss?",
+    "options": ["15%", "20%", "18%", "22%"],
+    "answer": "2"
+  },
+  {
+    "question": "A can complete a piece of work in 25 days while B can complete the same work in 30 days. They work on alternate basis, starting with A. Both A and B follow this pattern for 5 days and then A leaves the work. In how many days will B finish the remaining work?",
+    "options": ["24 2/5", "5 2/5", "20", "15"],
+    "answer": "1"
+  },
+  {
+    "question": "Based on the table, what is the number of students scoring less than 20% marks in aggregate?",
+    "options": ["13", "11", "10", "12"],
+    "answer": "2"
+  },
+  {
+    "question": "Two concentric circles are of radii 10 cm and 6 cm. Find the length of the chord of the larger circle which touches the smaller circle.",
+    "options": ["8 cm", "16 cm", "12 cm", "9 cm"],
+    "answer": "2"
+  },
+  {
+    "question": "If sin(a+b)=1 and cos(a–b)=1/2, then find a.",
+    "options": ["75°", "30°", "15°", "45°"],
+    "answer": "2"
+  },
+  {
+    "question": "A train 900 m long is running at 108 km/h. How long will it take to clear a 900 m long platform completely?",
+    "options": ["60 s", "45 s", "30 s", "18 s"],
+    "answer": "1"
+  },
+  {
+    "question": "If 7b/14 = 47, then what is the value of (80/49 + 104/7 + 120/7)?",
+    "options": ["80/49", "104/7", "120/7", "18/16"],
+    "answer": "2"
+  },
+  {
+    "question": "If ∠C = ∠Z and AC = XZ, then which condition is necessary for ∆ABC and ∆XYZ to be congruent?",
+    "options": ["AB = AC", "BC = YZ", "AB = XY", "BC = AB"],
+    "answer": "3"
+  },
+  {
+    "question": "A shopkeeper offers two discount schemes: (A) Buy 3 get 4 free, (B) Buy 5 get 6 free. Which scheme has the maximum discount percentage?",
+    "options": ["A", "No discount", "Both same", "B"],
+    "answer": "4"
+  },
+  {
+    "question": "In what time will ₹10,000 at 4% per annum produce the same interest as ₹8,000 does in 4 years at 5% simple interest?",
+    "options": ["5 years", "3 years", "4 years", "6 years"],
+    "answer": "1"
+  },
+  {
+    "question": "A man, a boy and a woman can finish a work in 10, 15 and 30 days respectively. In how many days can they finish the work together?",
+    "options": ["10", "5", "8", "6"],
+    "answer": "2"
+  },
+  {
+    "question": "If cosθ = √3/2, then tan²θ cos²θ = ?",
+    "options": ["1/4", "1/2", "3/2", "3/4"],
+    "answer": "2"
+  },
+  {
+    "question": "What is the value of (3x³ + 5x²y + 12xy² + 7y³), when x = –4 and y = –1?",
+    "options": ["–329", "–359", "–361", "–327"],
+    "answer": "3"
+  },
+  {
+    "question": "If the four numbers, 39, 117, 17 and y are in proportion, then find the value of y.",
+    "options": ["49", "51", "57", "85"],
+    "answer": "2"
+  },
+  {
+    "question": "The volume of a sphere of radius 4.2 cm is (π=22/7):",
+    "options": ["278.234 cm³", "312.725 cm³", "297.824 cm³", "310.464 cm³"],
+    "answer": "2"
+  },
+  {
+    "question": "If (a+b+c)=16, and (a²+b²+c²)=90, find (ab+bc+ca).",
+    "options": ["84", "83", "82", "81"],
+    "answer": "4"
+  },
+  {
+    "question": "If {(3sinθ – cosθ)/(cosθ + sinθ)} = 1, then the value of cotθ is:",
+    "options": ["3", "0", "1", "2"],
+    "answer": "3"
+  },
+  {
+    "question": "Two runners, Sony and Mony, start running on a circular track of length 200 m at speeds of 18 and 24 km/h respectively. After how much time will they meet again at the starting point?",
+    "options": ["120 s", "110 s", "100 s", "90 s"],
+    "answer": "1"
+  },
+  {
+    "question": "What will be the remainder when (265)^4081 + 9 is divided by 266?",
+    "options": ["8", "6", "1", "9"],
+    "answer": "4"
+  },
+  {
+    "question": "Neetu have been/waiting for me/since 10 o’clock/in the morning. Identify the error segment.",
+    "options": ["Neetu have been", "in the morning", "since 10 o’clock", "waiting for me"],
+    "answer": "1"
+  },
+  {
+    "question": "Select the most appropriate antonym of: Her dog can climb under the fence.",
+    "options": ["Over", "Sink", "Behind", "Beneath"],
+    "answer": "1"
+  },
+  {
+    "question": "Select the INCORRECTLY spelt word: The village beggars, no longer ill at ease in the gathering of gliterring dignitaries...",
+    "options": ["assigned", "apprentices", "beggars", "gliterring"],
+    "answer": "4"
+  },
+  {
+    "question": "The company’s board of directors will announce the financial results at the annual meeting tomorrow. Passive voice?",
+    "options": ["Will have been announced", "Are being announced", "Announced tomorrow", "Will be announced"],
+    "answer": "4"
+  },
+  {
+    "question": "Select the grammatically correct sentence.",
+    "options": ["The participants are waiting curiously.", "The participants has been waiting curiously.", "A participants is waiting curiously.", "The participants is waiting curiously."],
+    "answer": "1"
+  },
+  {
+    "question": "Neetu have been/waiting for me/since 10 o’clock/in the morning. Identify the error segment.",
+    "options": ["Neetu have been", "in the morning", "since 10 o’clock", "waiting for me"],
+    "answer": "1"
+  },
+  {
+    "question": "Select the most appropriate antonym of: Her dog can climb under the fence.",
+    "options": ["Over", "Sink", "Behind", "Beneath"],
+    "answer": "1"
+  },
+  {
+    "question": "Select the INCORRECTLY spelt word: The village beggars, no longer ill at ease in the gathering of gliterring dignitaries...",
+    "options": ["assigned", "apprentices", "beggars", "gliterring"],
+    "answer": "4"
+  },
+  {
+    "question": "The company’s board of directors will announce the financial results at the annual meeting tomorrow. Passive voice?",
+    "options": ["Will have been announced", "Are being announced", "Announced tomorrow", "Will be announced"],
+    "answer": "4"
+  },
+  {
+    "question": "Select the grammatically correct sentence.",
+    "options": [
+      "The participants of the competition are waiting for their turn curiously.",
+      "The participants of the competition has been waiting for their turn curiously.",
+      "A participants of the competition is waiting for their turn curiously.",
+      "The participants of the competition is waiting for their turn curiously."
+    ],
+    "answer": "1"
+  },
+  {
+    "question": "Select the most appropriate antonym of: Henry is so servile that other people take advantage of him.",
+    "options": ["Arrogant", "Sheepish", "Bickering", "Cunning"],
+    "answer": "1"
+  },
+  {
+    "question": "A thing fit to eat.",
+    "options": ["Eligible", "Digestible", "Curable", "Edible"],
+    "answer": "4"
+  },
+  {
+    "question": "Meaning of idiom: Lily-livered.",
+    "options": ["Brave", "Comical", "Not brave", "Naughty"],
+    "answer": "3"
+  },
+  {
+    "question": "Synonym of 'Zealous'.",
+    "options": ["Enthusiastic", "Detached", "Apathetic", "Indifferent"],
+    "answer": "1"
+  },
+  {
+    "question": "She had an ability to persuade others. Substitute 'persuade'.",
+    "options": ["halt", "suppress", "outrage", "impress"],
+    "answer": "4"
+  },
+  {
+    "question": "We must remember that what we teach our children is what we inculcate in them. Substitute 'inculcate'.",
+    "options": ["endanger", "inspire", "instil", "import"],
+    "answer": "3"
+  },
+  {
+    "question": "He won’t receive any better choice than this from anywhere. Passive voice?",
+    "options": [
+      "Any better choice won’t be received by him than this from anywhere.",
+      "Any better choice wouldn’t have received by him than this from anywhere.",
+      "Any better choice shouldn’t be received by him than this from anywhere.",
+      "Any better choice won’t have been be received by him than this from anywhere."
+    ],
+    "answer": "1"
+  },
+  {
+    "question": "Synonym of 'Feeble'.",
+    "options": ["Unheedful", "Strong", "Weak", "Baneful"],
+    "answer": "3"
+  },
+  {
+    "question": "Correct spelling: They denied having any associasion with the terrorists.",
+    "options": ["asociation", "asocciation", "assosiation", "association"],
+    "answer": "4"
+  },
+  {
+    "question": "Meaning of idiom: Pooja tried to explain the problem, but soon she tied herself up in knots.",
+    "options": [
+      "Be forced to explain your actions and punished",
+      "Become very confused when you are trying to explain something",
+      "Make no progress in an argument or discussion",
+      "Won’t modify an opinion or agree to changes"
+    ],
+    "answer": "2"
+  },
+  {
+    "question": "Arrange sentences: Iron smelting in India was common till 19th century...",
+    "options": ["ACDB", "DCAB", "BCDA", "CBDA"],
+    "answer": "1"
+  },
+  {
+    "question": "Arrange sentences: Iron foundries experiment in 1717...",
+    "options": ["BDAC", "ABDC", "BCAD", "CABD"],
+    "answer": "1"
+  },
+  {
+    "question": "She is _________ a peacock in the blue satin saree.",
+    "options": ["very beautiful as", "so beautiful as", "as beautiful as", "beautiful like"],
+    "answer": "3"
+  },
+  {
+    "question": "Arrange sentences: National flag Tiranga adopted in 1947...",
+    "options": ["CBAD", "CBDA", "BCDA", "BDCA"],
+    "answer": "3"
+  },
+  {
+    "question": "The hunter dogs followed the hyena’s ________.",
+    "options": ["sense", "scent", "cense", "cents"],
+    "answer": "2"
+  },
+  {
+    "question": "Human life is (1) _______ a unique blessing...",
+    "options": ["considering", "to consider", "considered", "consider"],
+    "answer": "3"
+  },
+  {
+    "question": "Depends on the (2) _______ of the Self.",
+    "options": ["witness", "known", "awareness", "aware"],
+    "answer": "3"
+  },
+  {
+    "question": "(3) _______ the formless God is invisible...",
+    "options": ["Since", "From", "Causing", "As per"],
+    "answer": "1"
+  },
+  {
+    "question": "(4) _______ , we are unable to develop any love for the Divine.",
+    "options": ["As a result", "As a reaction", "As a reason", "For"],
+    "answer": "1"
+  },
+  {
+    "question": "Religion like the white light of heavens (5) _______ multi-coloured fragmentations...",
+    "options": ["break into", "breaks to", "break from", "breaks into"],
+    "answer": "4"
+  }
+
+
+]

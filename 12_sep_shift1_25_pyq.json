@@ -1,0 +1,499 @@
+[
+  {
+    "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series: WZWT, WVOH, WRGV, WNYJ, ?",
+    "options": ["A) W J Q X", "B) W J Q W", "C) W H P X", "D) W J P X"],
+    "answer": "A"
+  },
+  {
+    "question": "Mekong : Tibet :: Amazon : ?",
+    "options": ["A) Chile", "B) Peru", "C) Colombia", "D) Ecuador"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series: C G K, G K O, K O S, O S W, ?",
+    "options": ["A) SDA", "B) KNB", "C) SWA", "D) KJH"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series: MIN, NJM, OKL, PLK, ?",
+    "options": ["A) QWS", "B) HGF", "C) QMJ", "D) UJH"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series: BRF, EUH, HXJ, KAL, ?",
+    "options": ["A) NMB", "B) NKH", "C) NHG", "D) NDN"],
+    "answer": "B"
+  },
+  {
+    "question": "Watt : Power :: Pascal : ?",
+    "options": ["A) Energy", "B) Temperature", "C) Pressure", "D) Force"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the letter-cluster from among the given options that can replace the question mark (?) in the following series: MCFI, NEKP, OGPW, PIUD, ?",
+    "options": ["A) NKYD", "B) QLYL", "C) QKZK", "D) QKZL"],
+    "answer": "D"
+  },
+  {
+    "question": "What comes next: 3, 12, 7, 16, 11, 20, 15, ?",
+    "options": ["A) 16", "B) 24", "C) 14", "D) 18"],
+    "answer": "D"
+  },
+  {
+    "question": "Each of the letters in the word STUDENT is arranged in alphabetical order. How many letters are there in the English alphabetical series between the letter that is second from the left and the one that is fourth from the right in the new letter-cluster formed?",
+    "options": ["A) 17", "B) 13", "C) 11", "D) 15"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following addresses are identical to each other?",
+    "options": ["A) 1 and 2", "B) 1 and 3", "C) 2 and 4", "D) 3 and 4"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is/are identical to the address given: Meenal Gupta 102, Silver Oaks, Sector 12, Noida, 201301",
+    "options": ["A) Option 1", "B) Option 2", "C) Option 3", "D) Option 4"],
+    "answer": "A"
+  },
+  {
+    "question": "Find the option that best completes the analogy. AG : IO :: CM : ?",
+    "options": ["A) KO", "B) KU", "C) KS", "D) KW"],
+    "answer": "A"
+  },
+  {
+    "question": "A is facing North, B is seated second to the right of A. Who is sitting immediately to the left of B?",
+    "options": ["A) Immediate right of A", "B) Opposite to A", "C) Immediate left of A", "D) Cannot be determined"],
+    "answer": "A"
+  },
+  {
+    "question": "TIME : VJOG :: WORD : ?",
+    "options": ["A) YPTF", "B) YQTG", "C) YPSF", "D) ZPSF"],
+    "answer": "B"
+  },
+  {
+    "question": "GNIDAER : READING :: NOITULOS : ?",
+    "options": ["A) SOLUTION", "B) SOLUNOIT", "C) NOILOSUT", "D) POLLUTION"],
+    "answer": "A"
+  },
+  {
+    "question": "AYRRJC : CATTLE :: NCPDCAR : ?",
+    "options": ["A) SUBJECTS", "B) NEGLECT", "C) PERFECT", "D) OPERATE"],
+    "answer": "C"
+  },
+  {
+    "question": "Identify the odd one: 2, 3, 5, 7, 11, 13, 17, 20",
+    "options": ["A) 17", "B) 13", "C) 20", "D) 11"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is the odd one out?",
+    "options": ["A) 2, 3, 5", "B) 11, 13, 17", "C) 4, 6, 8", "D) 17, 19, 23"],
+    "answer": "C"
+  },
+  {
+    "question": "Rani said, 'The man in the photo is my mother's son-in-law.' Who is the man to Rani?",
+    "options": ["A) Husband", "B) Father", "C) Uncle", "D) Cousin"],
+    "answer": "A"
+  },
+  {
+    "question": "In each of the following questions, a group of three numbers/symbols is given in each option. Identify the group that does NOT follow the same pattern as the others.",
+    "options": ["A) K11 : I9 : G7", "B) M13 : K11 : I9", "C) O15 : M13 : K11", "D) N14 : K11 : H8"],
+    "answer": "C"
+  },
+
+  {
+    "question": "In each of the following questions, a group of three numbers/symbols is given in each option. Identify the group that does NOT follow the same pattern as the others.",
+    "options": ["A) A1@ : B2# : C3$", "B) D4% : E5^ : F6&", "C) G7* : H8( : I9)", "D) J10_ : K11@ : L12@"],
+    "answer": "D"
+  },
+  {
+    "question": "Pointing to a man, a woman said, 'His mother is the only daughter of my father.' How is the man related to the woman?",
+    "options": ["A) Son", "B) Nephew", "C) Cousin", "D) Grandson"],
+    "answer": "A"
+  },
+  {
+    "question": "Pointing to a woman, John says, 'She is the wife of my uncle's only son.' How is the woman related to John?",
+    "options": ["A) Sister", "B) Cousin", "C) Sister-in-law", "D) Niece"],
+    "answer": "C"
+  },
+  {
+    "question": "A man said, 'My mother's husband's only son is the father of your sister's brother.' How is the man related to you?",
+    "options": ["A) Uncle", "B) Father", "C) Grandfather", "D) Brother"],
+    "answer": "D"
+  },
+  {
+    "question": "If # = ×, @ = –, $ = +, then evaluate: 9 # 2 @ 3 $ 1",
+    "options": ["A) 18", "B) 14", "C) 16", "D) 17"],
+    "answer": "C"
+  },
+  {
+    "question": "Where and when will the 59th National Cross Country Championships-2025 be held?",
+    "options": ["A) 10th January 2025, Lucknow, Uttar Pradesh", "B) 12th January 2025, Meerut, Uttar Pradesh", "C) 15th January 2025, Kanpur, Uttar Pradesh", "D) 12th January 2025, Jaipur, Rajasthan"],
+    "answer": "B"
+  },
+  {
+    "question": "Read the statements about the Goncha Festival of Bastar: 1. Tupki, a mock gun made of bamboo, uses Goncha fruit as bullets. 2. The chariot procession was started by Chalukya rulers. 3. Rath Yatra begins on Ashadh Shukla Dashmi and ends on Dutiya. Which of the above statements are correct?",
+    "options": ["A) Only 1 and 2", "B) Only 2 and 3", "C) Only 1 and 3", "D) 1, 2 and 3"],
+    "answer": "D"
+  },
+  {
+    "question": "In Carnatic music, a laghu with five beats is known as ___ jaati.",
+    "options": ["A) Tishra", "B) Chaturashra", "C) Khanda", "D) Mishra"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following statements about Judo is correct?",
+    "options": ["A) Judo was introduced in 1882 by Jigoro Kano in Japan.", "B) India's first National Judo Championship was held in 1970 at Delhi University.", "C) Kalpana Devi won gold at the 2010 Judo World Cup.", "D) Judo became an Olympic sport in 1965."],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following features distinguishes the Elephanta Caves from other rock-out sites of early India?",
+    "options": ["A) They are primarily Buddhist caves with large stupas.", "B) The caves focus on Shaivite themes and feature sculptural depth through light and shadow.", "C) They contain a mix of Jain Vaishnavite depictions in pillar halls.", "D) The caves are entirely monolithic structures from the Mauryan period."],
+    "answer": "B"
+  },
+  {
+    "question": "What is the core structural focus of the 2024 India-UAE Bilateral Investment Treaty (BIT) within India's international investment strategy?",
+    "options": ["A) Proposes joint sovereign funds and links INR swap with UAE banks.", "B) Focuses on pre-establishment rights and UAE-based arbitration.", "C) Assures post-establishment investor confidence via standard and national treatment.", "D) Aims at GCC-wide tax regulation under the India-led digital framework."],
+    "answer": "C"
+  },
+  {
+    "question": "The Santosh Trophy 2022–23 final was uniquely held in _____, where Karnataka defeated Meghalaya to win the title after 54 years.",
+    "options": ["A) Dubai", "B) Riyadh", "C) Doha", "D) Muscat"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following statements best captures the essence of 'Landscapes of Loss: The Story of an Indian Drought' by Kavitha Iyer?",
+    "options": ["A) A study on drought's human and ecological impacts in India.", "B) A fictional story about a family in a drought-hit area.", "C) A history of monsoon patterns and ancient agriculture in India.", "D) A colonial-era policy analysis of water management."],
+    "answer": "A"
+  },
+  {
+    "question": "Consider the following statements about glacial landforms: Statement 1: Hanging valleys are often found opening into main glacial valleys at higher elevations. Statement 2: Spurs of such hanging valleys are frequently truncated into triangular facets. Which of the following statements is/are Correct?",
+    "options": ["A) Only 1", "B) Only 2", "C) 1 and 2 are correct", "D) Neither 1 nor 2 is correct"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the primary function of the Crew Escape System (CES) on ISRO's Human Rated LVM3 (HLVM3) rocket?",
+    "options": ["A) To guide the crew module into its designated Low Earth Orbit.", "B) To eject the crew module to safety during launch emergencies.", "C) To assist in docking the crew module with a space station.", "D) To provide thermal shielding during re-entry into Earth's atmosphere."],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following statements about Justice Sanjiv Khanna is/are true?",
+    "options": ["A) He is the 51st Chief Justice of India", "B) He succeeded Justice D.Y. Chandrachud", "C) He served as CJI from 2023", "D) 1, 2 and 3 all are true"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following objectives are part of the National Population Policy (NPP) 2000?",
+    "options": ["A) Providing free and compulsory education up to 14 years of age", "B) Increasing fertility rate to ensure demographic dividend", "C) Reducing infant mortality rate below 30 per 1000 live births", "D) Promoting delayed marriage for girls"],
+    "answer": "C"
+  },
+  {
+    "question": "Which pathway in cellular respiration generates the most ATP?",
+    "options": ["A) Glycolysis", "B) Krebs cycle", "C) Electron transport chain", "D) Fermentation"],
+    "answer": "C"
+  },
+  {
+    "question": "Arrange the following events in chronological order. a. Eastern Zonal Council meeting 2022 b. States Reorganisation Act passed c. First Central Zonal Council meeting",
+    "options": ["A) b-c-a", "B) c-b-a", "C) a-b-c", "D) b-a-c"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following most accurately describes the legal character of the right to property under Article 300A of the Indian Constitution?",
+    "options": ["A) Fundamental right with compensation", "B) State can deprive without due process", "C) Constitutional legal right permitting deprivation only by authority of law", "D) Citizens can claim protection under Article 32"],
+    "answer": "C"
+  },
+  {
+    "question": "For a rigid body, the angular velocity of any particle about a given axis of rotation is:",
+    "options": ["A) Proportional to its distance from the axis", "B) The same for all particles", "C) Inversely proportional to its distance from the axis", "D) Always zero"],
+    "answer": "B"
+  },
+  {
+    "question": "The Bharatiya Sakshya Adhiniyam (BSA) places emphasis on the use of technology to ensure the authenticity of evidence. This is particularly relevant for:",
+    "options": ["A) Physical exhibits", "B) Hand-written diaries", "C) Digital and electronic evidence", "D) Oral confessions"],
+    "answer": "C"
+  },
+  {
+    "question": "Assertion (A): The One Nation One Ration Card ensures portability of food grains. Reason (R): It uses Aadhaar-enabled biometric authentication.",
+    "options": ["A) Both A and R true, R correct explanation", "B) Both A and R true, R not correct explanation", "C) A true, R false", "D) A false, R true"],
+    "answer": "A"
+  },
+  {
+    "question": "Cheraw, the bamboo dance performed using crossed bamboo sticks, is a folk dance of which state?",
+    "options": ["A) Mizoram", "B) Meghalaya", "C) Arunachal Pradesh", "D) Sikkim"],
+    "answer": "A"
+  },
+  {
+    "question": "What is a key factor assessed in the Global Firepower Military Strength Ranking 2025?",
+    "options": ["A) Economic Stability", "B) Cultural Influence", "C) Defence Budget", "D) Healthcare Spending"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following correctly describes cooperative sector industries?",
+    "options": ["A) Owned and operated by central government agencies", "B) Operated solely for export purposes", "C) Owned by workers or suppliers sharing profits and losses", "D) Maintained by foreign companies with Indian partnerships"],
+    "answer": "C"
+  },
+  {
+    "question": "Education is now placed under which list after the 42nd Amendment?",
+    "options": ["A) Union List", "B) State List", "C) Concurrent List", "D) Judicial List"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the main objective of the National Framework for Climate Services (NFCS) launched in 2024?",
+    "options": ["A) To set emission trading targets", "B) To regulate groundwater quality", "C) To deliver sector-specific climate information services", "D) To mandate carbon offsetting in the private sector"],
+    "answer": "C"
+  },
+  {
+    "question": "Argon is produced in Earth's crust via?",
+    "options": ["A) Decay of K-40", "B) Volcanoes", "C) Photosynthesis", "D) Cosmic rays"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is true about Fundamental Rights and DPSPs?",
+    "options": ["A) Both are justiciable and enforceable by courts", "B) DPSPs override Fundamental Rights when in conflict", "C) Fundamental Rights are justiciable, but DPSPs are not", "D) Parliament cannot amend Fundamental Rights for DPSPs"],
+    "answer": "C"
+  },
+  {
+    "question": "Arrange the fractions 5/9, 4/7, 3/5, and 2/5 in ascending order.",
+    "options": ["A) 3/5, 4/7, 2/3, 5/9", "B) 5/9, 4/7, 3/5, 2/3", "C) 2/3, 3/5, 4/7, 5/9", "D) 4/7, 5/9, 2/3, 3/5"],
+    "answer": "C"
+  },
+  {
+    "question": "Simplify: 2 1/2 × 36/19",
+    "options": ["A) 4.2", "B) 5.2", "C) 6.2", "D) 7.2"],
+    "answer": "C"
+  },
+  {
+    "question": "Evaluate: 7 1/4 - 5 6/13 + 1 2/3 - 4 1/4",
+    "options": ["A) -3 1/4", "B) 3 1/4", "C) -2 3/4", "D) 2 3/4"],
+    "answer": "C"
+  },
+  {
+    "question": "From a sample of 200 software engineers, determine the ratio of those proficient in Python to those proficient in Java. (Python & Java: 50, Python only: 70, Java only: 60, Neither: 20)",
+    "options": ["A) 11:12", "B) 12:11", "C) 7:6", "D) 6:7"],
+    "answer": "C"
+  },
+  {
+    "question": "Arvind started a business by investing ₹80,000. After 4 months Bhavin joined with ₹1,20,000. At the end of 8 months from the start, Chandan joined with ₹1,60,000. If the total profit is ₹1,05,000 at the end of the year, find the share of Chandan.",
+    "options": ["A) ₹26,500", "B) ₹26,000", "C) ₹26,200", "D) ₹26,250"],
+    "answer": "D"
+  },
+  {
+    "question": "A and B start a business. A invests ₹80,000 for 9 months, B invests ₹1,20,000 for 6 months. What is B's share of a ₹45,000 profit?",
+    "options": ["A) ₹26,500", "B) ₹28,000", "C) ₹36,000", "D) ₹22,500"],
+    "answer": "C"
+  },
+  {
+    "question": "What is the average of all integers between 100 and 250 that are exactly divisible by 11?",
+    "options": ["A) 176", "B) 186", "C) 196", "D) 146"],
+    "answer": "B"
+  },
+  {
+    "question": "Two oils priced at ₹90 per kg and ₹150 per kg are blended and sold at ₹144 per kg, achieving a profit margin of 20%. What is the ratio of the two oils in the mixture?",
+    "options": ["A) 1:1", "B) 2:1", "C) 3:2", "D) 4:1"],
+    "answer": "D"
+  },
+  {
+    "question": "A landlord bought a flat for ₹8,00,000. He wants to earn a 9% annual return on his investment after paying ₹2,000 per month for maintenance. What should be the monthly rent he charges?",
+    "options": ["A) ₹7,000", "B) ₹7,500", "C) ₹8,000", "D) ₹8,500"],
+    "answer": "C"
+  },
+  {
+    "question": "An amount is said to double in 5 years with compound interest. How many years will it take for the amount to grow to 8 times its original value?",
+    "options": ["A) 15", "B) 16", "C) 17", "D) 18"],
+    "answer": "A"
+  },
+  {
+    "question": "A sum becomes ₹6,600 in 2 years and ₹7,920 in 3 years at compound interest. What is the original principal?",
+    "options": ["A) ₹4,000.33", "B) ₹5,583.33", "C) ₹4,583.33", "D) ₹6,583.33"],
+    "answer": "C"
+  },
+  {
+    "question": "Suman purchased 25 litres of milk at ₹45 per litre and another 15 litres of milk at ₹50 per litre. She combined both quantities and then sold the entire mixture at ₹48 per litre. What was her total profit or loss?",
+    "options": ["A) Loss of ₹45", "B) Profit of ₹45", "C) Profit of ₹90", "D) Loss of ₹90"],
+    "answer": "B"
+  },
+  {
+    "question": "A toy manufacturer produced 1200 toy cars at a total cost of ₹90,000. He donated 200 cars to a charity event. For the rest, he announced a 10% discount on the market price of ₹120 per car. He also offered 2 toy cars free for every 8 toy cars purchased. If all 1200 toy cars were distributed, what is his overall gain or loss percentage?",
+    "options": ["A) 4% loss", "B) 4% profit", "C) 5% loss", "D) 5% profit"],
+    "answer": "A"
+  },
+  {
+    "question": "A retailer marks an air conditioner 80% above its cost price. He offers a first discount of 25% on the marked price. During a festive offer, an additional discount of 10% is applied on the already discounted price. If the final selling price is ₹15,552, what is the approximate cost price of the air conditioner?",
+    "options": ["A) ₹9,000", "B) ₹9,200", "C) ₹12,800", "D) ₹10,000"],
+    "answer": "C"
+  },
+  {
+    "question": "A 40-litre mixture contains juice and water in the ratio 5:3. How much water (in litres) must be added to this mixture to change the ratio of juice to water to 2:3?",
+    "options": ["A) 15.5 litres", "B) 22.5 litres", "C) 25 litres", "D) 30 litres"],
+    "answer": "C"
+  },
+  {
+    "question": "A is able to complete a task in 15 days, while B takes 20 days to finish the same task. If they collaborate and work together for 4 days, what fraction of the work will still remain?",
+    "options": ["A) 1/4", "B) 7/15", "C) 8/15", "D) 11/15"],
+    "answer": "C"
+  },
+  {
+    "question": "The average of 15 numbers is 80. The average of the first 6 numbers is 72. The average of the next 6 numbers is 25% more than the average of the first 6 numbers. The 13th number is 8 more than the 15th number, and the 14th number is 10 less than the 15th number. What is the average of the 13th and 14th numbers?",
+    "options": ["A) 70.89", "B) 85", "C) 75.67", "D) 80.65"],
+    "answer": "C"
+  },
+  {
+    "question": "Three pipes, A, B and C, are capable of filling a tank in 6, 8 and 12 hours, respectively. When all three pipes are opened together, they operate for 2 hours before pipe C is closed. How much additional time will it take to completely fill the tank after that?",
+    "options": ["A) 6/7 hours", "B) 2/6 hours", "C) 3/5 hours", "D) 9/2 hours"],
+    "answer": "C"
+  },
+  {
+    "question": "A bullet train covers a fixed distance in 30 minutes at an average speed of 240 km/h. Due to track maintenance, it needs to be diverted, increasing the distance by 20%. If the train needs to arrive at its destination on time (i.e., in 30 minutes), what should its new average speed be in km/h?",
+    "options": ["A) 280 km/h", "B) 300 km/h", "C) 288 km/h", "D) 320 km/h"],
+    "answer": "B"
+  },
+  {
+    "question": "Two cars, X and Y, start from points 360 km apart and travel at constant speeds. If they move towards each other, they meet in 4 hours. If they move in the same direction, they meet in 12 hours. What is the speed of car X? (Assume X is the faster car.)",
+    "options": ["A) 60 km/h", "B) 75 km/h", "C) 45 km/h", "D) 90 km/h"],
+    "answer": "B"
+  },
+  {
+    "question": "A circular pizza having a radius of 21 cm. If 75% of it is eaten, what is the area of pizza remaining?",
+    "options": ["A) 173.25 cm²", "B) 346.36 cm²", "C) 432.25 cm²", "D) 115.5 cm²"],
+    "answer": "B"
+  },
+  {
+    "question": "A ring-shaped disc has an outer radius of 10 cm and an inner radius of 7 cm. What is the approximate ratio of the ring's area to the whole outer circle?",
+    "options": ["A) 1:2", "B) 2:3", "C) 3:4", "D) 4:5"],
+    "answer": "B"
+  },
+  {
+    "question": "A bicycle wheel has a radius of 35 cm. What percentage of its circumference is covered in a quarter turn? (Use π = 22/7)",
+    "options": ["A) 15%", "B) 25%", "C) 30%", "D) 35%"],
+    "answer": "B"
+  },
+  {
+    "question": "The line y = mx + 5 passes through (1,8). Find m.",
+    "options": ["A) 5", "B) 4", "C) 3", "D) 2"],
+    "answer": "B"
+  },
+  {
+    "question": "313 + 183 – 373 + 210 is equal to:",
+    "options": ["A) –36810", "B) –14820", "C) 45670", "D) –23450"],
+    "answer": "B"
+  },
+  {
+    "question": "Choose the correct one-word substitute for: 'An official reprimand or strong criticism'.",
+    "options": ["A) Accusation", "B) Denunciation", "C) Censure", "D) Indictment"],
+    "answer": "C"
+  },
+  {
+    "question": "Choose the correct meaning of idiom: Hobson's choice",
+    "options": ["A) A dilemma between two evils", "B) A free and fair decision", "C) No real choice at all", "D) A selection made under duress"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the most appropriate antonym of the given word: Perfidious",
+    "options": ["A) Betraying", "B) Faithless", "C) Loyal", "D) Treacherous"],
+    "answer": "C"
+  },
+  {
+    "question": "Identify the misspelt word",
+    "options": ["A) Vicereine", "B) Floccinaucinihilipilification", "C) Defenestrate", "D) Quintessance"],
+    "answer": "D"
+  },
+  {
+    "question": "Spot the correct spelling of a CSF-shunt procedure.",
+    "options": ["A) Ventriculoperitoneal", "B) Ventriculoperitonal", "C) Ventriculaperitoneal", "D) Ventriculoperetoneal"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the most appropriate synonym of the given word: PERFIDIOUS",
+    "options": ["A) Honest", "B) Faithful", "C) Treacherous", "D) Loyal"],
+    "answer": "C"
+  },
+  {
+    "question": "The startup scaled so rapidly that its infrastructure could ___________ keep pace.",
+    "options": ["A) barely", "B) merely", "C) scarcely", "D) all but"],
+    "answer": "A"
+  },
+  {
+    "question": "Rare though the phenomenon is, it can occur ___________ prolonged drought conditions.",
+    "options": ["A) towards", "B) amid", "C) among", "D) under"],
+    "answer": "B"
+  },
+  {
+    "question": "While the proposal ___________ appeared pragmatic on paper, its implementation proved complicated than expected.",
+    "options": ["A) less", "B) more", "C) much", "D) rather"],
+    "answer": "B"
+  },
+  {
+    "question": "Find the part of the sentence that contains an error: That the report failed to address the root causes (1)/ of the community unrest were surprising (2)/ given the exhaustive data (3)/compiled over several months. (4)",
+    "options": ["A) (1)", "B) (2)", "C) (3)", "D) (4)"],
+    "answer": "B"
+  },
+  {
+    "question": "Find the part of the sentence that contains an error: What renders the draft legislation particularly contentious is not its proposed realignment of fiscal powers per se, (1)/ but that it presumes, without empirical substantiation, (2)/ a fiscal equivalence among states whose developmental baselines are (3)/incommensurable by any normative metric. (4)",
+    "options": ["A) (1)", "B) (2)", "C) (3)", "D) (4)"],
+    "answer": "C"
+  },
+  {
+    "question": "Change the following from active to passive: They have been neglecting maintenance of the archives for years.",
+    "options": ["A) Maintenance of the archives had been neglected by them for years.", "B) Maintenance of the archives is being neglected by them for years.", "C) Maintenance of the archives was being neglected by them for years.", "D) Maintenance of the archives has been being neglected by them for years."],
+    "answer": "D"
+  },
+  {
+    "question": "Select the sentence containing the homonym of the highlighted word: The choir began the introit at the priest's signal.",
+    "options": ["A) The child sang the introit during the intermission.", "B) The introit was replaced by an organ improvisation.", "C) The missal included Latin text for the introit.", "D) The cantor rehearsed the Sunday introit."],
+    "answer": "A"
+  },
+  {
+    "question": "Convert the sentence provided below from its passive voice structure to an active voice structure: It was being suggested by multiple sources that the operation had been compromised internally.",
+    "options": ["A) Multiple sources suggested the operation was compromised internally.", "B) The operation was compromised, multiple sources suggested.", "C) The sources were suggesting an operation compromise.", "D) The operation had compromised multiple internal sources."],
+    "answer": "A"
+  },
+  {
+    "question": "According to the passage, how is wisdom primarily acquired?",
+    "options": ["A) Through textbooks", "B) Through emotional detachment", "C) Through experience and reflection", "D) Through algorithmic thinking"],
+    "answer": "C"
+  },
+  {
+    "question": "What does the author mean by 'wisdom enriches the soul'?",
+    "options": ["A) It enhances academic success", "B) It fosters deeper moral insight", "C) It improves verbal expression", "D) It sharpens mathematical skills"],
+    "answer": "B"
+  },
+  {
+    "question": "Who, according to the author, can be wise despite formal education?",
+    "options": ["A) Scientists", "B) Farmers", "C) Professors", "D) Engineers"],
+    "answer": "B"
+  },
+  {
+    "question": "What is the central contrast drawn in the passage?",
+    "options": ["A) Education vs. career", "B) Intelligence vs. memory", "C) Reading vs. writing", "D) Formal learning vs. applied wisdom"],
+    "answer": "D"
+  },
+  {
+    "question": "According to the author, why has the gap between education and wisdom widened in recent times?",
+    "options": ["A) Due to the overuse of social media", "B) Because wisdom is no longer valued", "C) Because of rote learning and algorithmic methods", "D) Because people stop learning after school"],
+    "answer": "C"
+  },
+  {
+    "question": "Choose the most suitable option to replace the part of the sentence: She has the reputation to be a kind woman.",
+    "options": ["A) to have kindness", "B) of being a kind woman", "C) of being the kind woman", "D) to be kind-hearted"],
+    "answer": "B"
+  },
+  {
+    "question": "Choose the most suitable option to replace the highlighted part of the sentence: The doctor advised him to avoid eating sweets and doing exercise regularly.",
+    "options": ["A) avoiding sweets and doing regular exercise", "B) to avoid sweets and to exercise regularly", "C) to avoid eating sweets and to exercise regularly", "D) to not eat sweets and do exercises"],
+    "answer": "C"
+  },
+  {
+    "question": "He asked me, 'Have you done your homework?'",
+    "options": ["A) He asked me if I had done my homework.", "B) He asked me have I done my homework.", "C) He asked me whether I have done my homework.", "D) He asked me whether had I done my homework."],
+    "answer": "A"
+  },
+  {
+    "question": "He said that he would join the meeting after lunch.",
+    "options": ["A) 'I will join the meeting after lunch', he said.", "B) 'I would join the meeting after lunch', he said.", "C) 'I shall join the meeting after lunch', he said.", "D) 'I can join the meeting after lunch', he said."],
+    "answer": "A"
+  },
+  {
+    "question": "Rearrange the following sentences in correct order to make a logical passage: 1. A media strategy was framed based on outreach results. 2. Demographic metrics were tracked from campaign dashboards. 3. User interactions were collected across platforms. 4. Analysts segmented users by age and behaviour.",
+    "options": ["A) 3-2-4-1", "B) 2-3-1-4", "C) 3-1-4-2", "D) 4-1-2-3"],
+    "answer": "A"
+  }
+  
+]

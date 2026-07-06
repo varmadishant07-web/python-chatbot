@@ -1,0 +1,483 @@
+[
+  {
+    "question": "Select the combination of letters that when sequentially placed in the blanks of the given series will complete the series. ABC_FG_JK_MOPQ_TUV_Y",
+    "options": ["A) DHLRW", "B) DHLSX", "C) EHLRX", "D) EHLRW"],
+    "answer": "A"
+  },
+  {
+    "question": "In a certain code language, ‘FUTURE’ is written as ‘IXWXUH’ and ‘ISLAND’ is written as ‘LVODQG’. How will ‘JERSEY’ be written?",
+    "options": ["A) KHTUHA", "B) MHTVGB", "C) MHUVHB", "D) KGTVGA"],
+    "answer": "C"
+  },
+  {
+    "question": "Statements: All Grapes are Berries. Some Berries are Juices. All Juices are Sodas. Conclusions: (I) Some Berries are Grapes. (II) Some Sodas are Berries.",
+    "options": ["A) Only I", "B) Only II", "C) Both I and II", "D) Neither"],
+    "answer": "B"
+  },
+  {
+    "question": "How many triangles are there in the given figure?",
+    "options": ["A) 8", "B) 10", "C) 12", "D) 14"],
+    "answer": "C"
+  },
+  {
+    "question": "Six numbers 5,3,6,7,9,2 are on faces of a dice. Two positions shown. Find opposite face of 5.",
+    "options": ["A) 2", "B) 9", "C) 3", "D) 6"],
+    "answer": "B"
+  },
+  {
+    "question": "‘Conceal’ is related to ‘Disclose’ in the same way as ‘Identical’ is related to?",
+    "options": ["A) Similar", "B) Analogous", "C) Distinct", "D) Homogeneous"],
+    "answer": "C"
+  },
+  {
+    "question": "Each letter in ‘DARKEN’ arranged alphabetically. How many letters between 2nd from left and 3rd from right?",
+    "options": ["A) Eight", "B) Six", "C) Seven", "D) Five"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the number if ‘+’ and ‘–’ interchanged, ‘×’ and ‘÷’ interchanged: 11 ÷ 8 – 78 × 6 + 37 = ?",
+    "options": ["A) 62", "B) 64", "C) 58", "D) 71"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the set in which numbers are related like 3–20–5, 4–17–3.",
+    "options": ["A) 8–36–11", "B) 5–28–9", "C) 9–77–8", "D) 11–28–5"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the set in which numbers are related like (16,7,112),(8,12,96).",
+    "options": ["A) (13,7,96)", "B) (14,9,128)", "C) (12,5,65)", "D) (15,8,120)"],
+    "answer": "B"
+  },
+  {
+    "question": "In code language: ‘A+B’=mother, ‘A–B’=brother, ‘A×B’=wife, ‘A÷B’=father. How is I related to H if ‘B+R×I–T÷H’?",
+    "options": ["A) Brother", "B) Father’s brother", "C) Father’s sister", "D) Father’s father"],
+    "answer": "B"
+  },
+  {
+    "question": "Four letter-clusters given. Odd one out?",
+    "options": ["A) PRUZ", "B) ORTU", "C) XZCH", "D) MORW"],
+    "answer": "C"
+  },
+  {
+    "question": "Number pairs: second obtained by operation on first. Find odd pair.",
+    "options": ["A) 34:44", "B) 23:25", "C) 35:36", "D) 13:16"],
+    "answer": "B"
+  },
+  {
+    "question": "Two dice positions shown with faces Z,G,M,F,H,S. Opposite of G?",
+    "options": ["A) S", "B) F", "C) H", "D) M"],
+    "answer": "B"
+  },
+  {
+    "question": "Sets: 48–50–46–52; 37–39–35–41. Which option follows same operations?",
+    "options": ["A) 26–28–24–30", "B) 21–23–29–27", "C) 19–17–21–25", "D) 15–13–9–19"],
+    "answer": "A"
+  },
+  {
+    "question": "Series: 176,167,156,147,136, ?",
+    "options": ["A) 126", "B) 119", "C) 127", "D) 124"],
+    "answer": "A"
+  },
+  {
+    "question": "Series: FX32, EV38, DT44, CR50, ?",
+    "options": ["A) BP56", "B) CR54", "C) DP55", "D) CQ55"],
+    "answer": "A"
+  },
+  {
+    "question": "Equation with ÷ and – interchanged, × and + interchanged: 7+4÷18–3×2=?",
+    "options": ["A) 18", "B) 16", "C) 24", "D) 20"],
+    "answer": "B"
+  },
+  {
+    "question": "Series: QGMW, VCPU, AYSS, ?, KQYO",
+    "options": ["A) FUVQ", "B) FTUO", "C) FVQO", "D) FUXO"],
+    "answer": "C"
+  },
+  {
+    "question": "In code language: D=16, B=4, T=400. How is H coded?",
+    "options": ["A) 36", "B) 64", "C) 25", "D) 8"],
+    "answer": "A"
+  },
+  {
+    "question": "In code language: ‘bright colour rainbow’=‘mq bj st’, ‘sunny bright day’=‘nv bj fm’. How is ‘bright’ coded?",
+    "options": ["A) st", "B) mq", "C) nv", "D) bj"],
+    "answer": "D"
+  },
+  {
+    "question": "At the 36th National Games, Hashika Ramchandra won six gold medals in which sport?",
+    "options": ["A) Swimming", "B) Boxing", "C) Wrestling", "D) Badminton"],
+    "answer": "A"
+  },
+  {
+    "question": "Which state in India was most transformed by the Green Revolution?",
+    "options": ["A) Kerala", "B) Maharashtra", "C) Punjab", "D) West Bengal"],
+    "answer": "C"
+  },
+  {
+    "question": "Which port was developed as a Satellite port to relieve pressure at Mumbai port?",
+    "options": ["A) Marmagao Port", "B) New Mangalore Port", "C) Deendayal Port Authority", "D) Jawaharlal Nehru Port"],
+    "answer": "D"
+  },
+  {
+    "question": "Who was the shortest-serving Prime Minister of India?",
+    "options": ["A) Atal Bihari Vajpayee", "B) Gulzarilal Nanda", "C) Chandra Shekhar", "D) Charan Singh"],
+    "answer": "B"
+  },
+  {
+    "question": "In Mathura school of Art, sculptures of Brahmanical deities were carved during which period?",
+    "options": ["A) Satavahana", "B) Shaka", "C) Parthian", "D) Kushana"],
+    "answer": "D"
+  },
+  {
+    "question": "When does the government run a deficit budget?",
+    "options": ["A) Expenditure and revenue both zero", "B) Revenue exceeds expenditure", "C) Expenditure equals revenue", "D) Expenditure exceeds revenue"],
+    "answer": "D"
+  },
+  {
+    "question": "Tsang Po and Jamuna are other names of which river?",
+    "options": ["A) Narmada", "B) Indus", "C) Ganga", "D) Brahmaputra"],
+    "answer": "D"
+  },
+  {
+    "question": "Which group/party was started in San Francisco during Indian National Movement?",
+    "options": ["A) Khilafat Committee", "B) Ghadar Party", "C) Swaraj Party", "D) HSRA"],
+    "answer": "B"
+  },
+  {
+    "question": "Which organisation is NOT a winner of UN’s $100,000 prize 'Best Small Business: Good Food for All'?",
+    "options": ["A) Edible Routes Pvt Ltd", "B) Oorja Development Solutions", "C) Taru Naturals", "D) Patanjali"],
+    "answer": "D"
+  },
+  {
+    "question": "‘Castling’ is related to which sport?",
+    "options": ["A) Chess", "B) Billiards", "C) Tennis", "D) Table tennis"],
+    "answer": "A"
+  },
+  {
+    "question": "Cost of 'Nand Baba Milk Mission' scheme launched by UP govt in 2023?",
+    "options": ["A) ₹2000 crore", "B) ₹1500 crore", "C) ₹500 crore", "D) ₹1000 crore"],
+    "answer": "A"
+  },
+  {
+    "question": "In vernier calliper, internal jaw is used to measure?",
+    "options": ["A) Depth of beaker", "B) Length correct up to 1 mm", "C) Length of rod & diameter of sphere", "D) Internal diameter of hollow cylinder/pipes"],
+    "answer": "D"
+  },
+  {
+    "question": "Match Column A with Column B: i. Glucose ii. Yeast iii. Glycolysis iv. Pyruvic acid",
+    "options": ["A) i-d, ii-c, iii-b, iv-a", "B) i-b, ii-d, iii-a, iv-c", "C) i-a, ii-b, iii-c, iv-d", "D) i-b, ii-a, iii-d, iv-c"],
+    "answer": "A"
+  },
+  {
+    "question": "If a bar magnet is hung from a string, in which direction does its north pole point?",
+    "options": ["A) North", "B) South", "C) East", "D) West"],
+    "answer": "A"
+  },
+  {
+    "question": "Match Column A with Column B: i. Hexapoda ii. Crustacea iii. Myriapoda iv. Chelicerata",
+    "options": ["A) i-b, ii-a, iii-d, iv-c", "B) i-d, ii-c, iii-b, iv-a", "C) i-a, ii-b, iii-c, iv-d", "D) i-b, ii-c, iii-a, iv-d"],
+    "answer": "A"
+  },
+  {
+    "question": "Fugdi dance is associated with which state?",
+    "options": ["A) Uttar Pradesh", "B) Goa", "C) Kerala", "D) Uttarakhand"],
+    "answer": "B"
+  },
+  {
+    "question": "Concept of 'Independence of judiciary' in Indian Constitution taken from?",
+    "options": ["A) France", "B) Britain", "C) Ireland", "D) USA"],
+    "answer": "C"
+  },
+  {
+    "question": "Umayalpuram K Sivaraman is associated with which instrument?",
+    "options": ["A) Dhol", "B) Sitar", "C) Mridangam", "D) Guitar"],
+    "answer": "C"
+  },
+  {
+    "question": "Rottela Panduga (Roti Festival) is celebrated in which state?",
+    "options": ["A) Maharashtra", "B) Andhra Pradesh", "C) Tamil Nadu", "D) Karnataka"],
+    "answer": "B"
+  },
+  {
+    "question": "Belur Math was founded by which social reformer?",
+    "options": ["A) KT Telang", "B) Swami Vivekananda", "C) VN Mandlik", "D) RG Bhandarkar"],
+    "answer": "B"
+  },
+  {
+    "question": "Which part of mountain receives most rainfall from moisture-laden winds?",
+    "options": ["A) Leeward side", "B) Relief side", "C) Upward side", "D) Windward side"],
+    "answer": "D"
+  },
+  {
+    "question": "Which singer from Assam was posthumously awarded Bharat Ratna in 2019?",
+    "options": ["A) Rameshwar Pathak", "B) Padmanav Bordoloi", "C) Archana Mahanta", "D) Bhupen Hazarika"],
+    "answer": "D"
+  },
+  {
+    "question": "Medini Rai, Hasan Khan, Mahmud Lodi joined Rana Sanga to fight against which Mughal ruler?",
+    "options": ["A) Aurangzeb", "B) Humayun", "C) Babur", "D) Akbar"],
+    "answer": "C"
+  },
+  {
+    "question": "Which writ is issued when a lower court goes beyond jurisdiction?",
+    "options": ["A) Certiorari", "B) Quo Warranto", "C) Habeas Corpus", "D) Prohibition"],
+    "answer": "A"
+  },
+  {
+    "question": "As per UNDP, rank of Sri Lanka in HDI (2022)?",
+    "options": ["A) 72/189", "B) 74/189", "C) 75/189", "D) 73/189"],
+    "answer": "B"
+  },
+  {
+    "question": "If 8cotθ = 7 then the value of 1 + sinθ cosθ is:",
+    "options": ["A) 1 + 113/8", "B) 7 + 113/8", "C) 1 + 113/7", "D) 8 + 113/7"],
+    "answer": "B"
+  },
+  {
+    "question": "Company D has 25 zones, avg 450 employees per zone, male:female = 5:4. Find total male employees.",
+    "options": ["A) 6000", "B) 6750", "C) 6500", "D) 6250"],
+    "answer": "B"
+  },
+  {
+    "question": "In ΔABC, AC=BC, ∠BAC=70°. Side BC produced to D. Find 2.5∠ACD – 1.5∠ABC.",
+    "options": ["A) 235°", "B) 245°", "C) 225°", "D) 230°"],
+    "answer": "B"
+  },
+  {
+    "question": "Marked price of watch = ₹15,620, discount 27%. Price paid (nearest tens)?",
+    "options": ["A) 11,400", "B) 9,880", "C) 2,500", "D) 10,800"],
+    "answer": "B"
+  },
+  {
+    "question": "Number 45yz0 divisible by 40. Max possible value of (y+z)?",
+    "options": ["A) 16", "B) 18", "C) 7", "D) 5"],
+    "answer": "B"
+  },
+  {
+    "question": "If x=6+2, y=6–2, find (x/y + y/x – 2/3).",
+    "options": ["A) 22", "B) 35", "C) 42", "D) 97"],
+    "answer": "C"
+  },
+  {
+    "question": "Average deaths during April across all cities (rounded off)?",
+    "options": ["A) 953", "B) 965", "C) 928", "D) 934"],
+    "answer": "B"
+  },
+  {
+    "question": "If a:b = c:d = e:f = 5:7, find (3a+5c+11e):(3b+5d+11f).",
+    "options": ["A) 11:7", "B) 3:7", "C) 7:11", "D) 5:7"],
+    "answer": "C"
+  },
+  {
+    "question": "Varun & Raju together complete job in 40 hrs. Varun alone in 50 hrs. Raju alone?",
+    "options": ["A) 170", "B) 150", "C) 200", "D) 190"],
+    "answer": "C"
+  },
+  {
+    "question": "Principal that amounts to ₹21,420 in 2 years at 9.5% p.a. SI?",
+    "options": ["A) ₹16,000", "B) ₹12,000", "C) ₹11,273", "D) ₹18,000"],
+    "answer": "D"
+  },
+  {
+    "question": "Raman fixes sale price 16% above cost. Sells at 12% less than fixed price. Profit %?",
+    "options": ["A) 0.08%", "B) 2.08%", "C) 1.07%", "D) 3.01%"],
+    "answer": "B"
+  },
+  {
+    "question": "If 2a–b=3 and 8a³–b³=999, find 4a²–b².",
+    "options": ["A) 61", "B) 65", "C) 67", "D) 63"],
+    "answer": "D"
+  },
+  {
+    "question": "Cylinder radius=21 cm, height=5 cm. Find total surface area (π=22/7).",
+    "options": ["A) 3432 cm²", "B) 5212 cm²", "C) 3816 cm²", "D) 4312 cm²"],
+    "answer": "C"
+  },
+  {
+    "question": "If p = sinA cosA, then (sinA/cosA + cosA/sinA – 1) equals?",
+    "options": ["A) p–1", "B) 1/p", "C) 1/(1–p)", "D) 1/(1+p)"],
+    "answer": "D"
+  },
+  {
+    "question": "Thief runs 1.5 km before caught. Police speed=70 km/h, distance=250 m. Find thief’s speed.",
+    "options": ["A) 65 km/h", "B) 50 km/h", "C) 55 km/h", "D) 60 km/h"],
+    "answer": "D"
+  },
+  {
+    "question": "Company shares: Jeevan 10%, Kiran 15%, Lokesh 8%, Rasool 22%, Meera 45%. Jeevan sells 20,000 shares to Meera. How many shares will Meera have?",
+    "options": ["A) 4,60,000", "B) 4,80,000", "C) 4,70,000", "D) 5,10,000"],
+    "answer": "C"
+  },
+  {
+    "question": "Sum of two consecutive even numbers=174. Smaller number?",
+    "options": ["A) 86", "B) 84", "C) 88", "D) 90"],
+    "answer": "B"
+  },
+  {
+    "question": "Sector angle=80°, arc length=96π. Radius?",
+    "options": ["A) 196 units", "B) 216 units", "C) 204 units", "D) 116 units"],
+    "answer": "C"
+  },
+  {
+    "question": "Simplify: (60+64÷4 of 4) × {1000 ÷ ((10 of (3+2)) × 2 of 5)} – 28 + (100×3 of 3).",
+    "options": ["A) 1000", "B) 100", "C) 500", "D) 600"],
+    "answer": "A"
+  },
+  {
+    "question": "In ΔABC, DE||BC, AE:EC=5:3. If AB=6.4 units, find DB.",
+    "options": ["A) 3.2", "B) 5", "C) 4", "D) 2.4"],
+    "answer": "C"
+  },
+  {
+    "question": "Circle centre O, arc ABC subtends 138°. Chord AB produced to P. Find ∠CBP.",
+    "options": ["A) 42°", "B) 111°", "C) 69°", "D) 108°"],
+    "answer": "C"
+  },
+  {
+    "question": "Difference between average sales turnover of all companies between 2018–19 and 2019–20?",
+    "options": ["A) ₹2 crore", "B) ₹5 crore", "C) ₹6.5 crore", "D) ₹3.5 crore"],
+    "answer": "C"
+  },
+  {
+    "question": "Suresh’s expenditure:savings=3:1. Income ↑25%. Savings ↑20%. Expenditure ↑?",
+    "options": ["A) 26⅔%", "B) 27⅔%", "C) 25⅔%", "D) 28⅔%"],
+    "answer": "B"
+  },
+  {
+    "question": "Half litre solution contains 15% alcohol. To change concentration to 50%, add alcohol?",
+    "options": ["A) 400 ml", "B) 350 ml", "C) 175 ml", "D) 250 ml"],
+    "answer": "D"
+  },
+  {
+    "question": "In ΔABC, right angled at B, if tanC = (2√2)/(sinC+cosC)(1+cotC), find value.",
+    "options": ["A) 16/3", "B) 3/4", "C) 3/16", "D) 4/15"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the INCORRECTLY spelt word.",
+    "options": ["A) Accessibility", "B) Apparatus", "C) Aptitude", "D) Atrocios"],
+    "answer": "D"
+  },
+  {
+    "question": "Identify the error: My colleague always works latest than me.",
+    "options": ["A) My colleague", "B) latest", "C) than me", "D) always works"],
+    "answer": "B"
+  },
+  {
+    "question": "One-word substitute: Loud enough to be heard.",
+    "options": ["A) Audit", "B) Audacity", "C) Audacious", "D) Audible"],
+    "answer": "D"
+  },
+  {
+    "question": "Synonym of 'Munificent'.",
+    "options": ["A) Miserly", "B) Malicious", "C) Underappreciated", "D) Magnanimous"],
+    "answer": "D"
+  },
+  {
+    "question": "Arrange: P) once said Q) a wise man R) that action speaks S) louder than words.",
+    "options": ["A) SQPR", "B) QSRP", "C) PQRS", "D) QPRS"],
+    "answer": "B"
+  },
+  {
+    "question": "Fill blank: Just bite the .......... and tell him the truth.",
+    "options": ["A) shot", "B) gun", "C) floor", "D) bullet"],
+    "answer": "B"
+  },
+  {
+    "question": "Opposite of 'taboo'.",
+    "options": ["A) Prescription", "B) Obedience", "C) Acceptable", "D) Cooperation"],
+    "answer": "C"
+  },
+  {
+    "question": "Substitute: Verity is a good virtue for human life.",
+    "options": ["A) Truth", "B) Information", "C) Knowledge", "D) Cooperation"],
+    "answer": "A"
+  },
+  {
+    "question": "Arrange: Founding father / is / of / New Historicism / Greenbalt / considered / the.",
+    "options": ["A) Greenbelt is the founding father...", "B) Greenbalt is considered the founding father...", "C) The founding father of New Historicism is considered Greenbalt.", "D) The founding father is considered Greenbalt of New Historicism."],
+    "answer": "B"
+  },
+  {
+    "question": "Fill blank: The team .......... the championship before their star player got injured.",
+    "options": ["A) has won", "B) was won", "C) win", "D) had won"],
+    "answer": "D"
+  },
+  {
+    "question": "Antonym: He is always active in a party but .......... in the class.",
+    "options": ["A) angry", "B) inert", "C) careless", "D) naughty"],
+    "answer": "B"
+  },
+  {
+    "question": "Correct spelling: In our quest for power, we often fail to acknowlege others.",
+    "options": ["A) acknowledge", "B) accknowledge", "C) acknowlede", "D) acknowledje"],
+    "answer": "A"
+  },
+  {
+    "question": "One-word substitute: Money collected from people for a cause.",
+    "options": ["A) Deposit", "B) Fund", "C) Collection", "D) Savings"],
+    "answer": "B"
+  },
+  {
+    "question": "Meaning of idiom: Bincy’s mother kept her cards close to her chest.",
+    "options": ["A) Kept her plans hidden", "B) Informed to keep cards safe", "C) Kept purse and money by herself", "D) Decided to show affection"],
+    "answer": "A"
+  },
+  {
+    "question": "Active voice: The issue has been successfully resolved by the customer care team.",
+    "options": ["A) The customer care team has successfully resolved the issue.", "B) The issue has successfully resolved the customer care team.", "C) The customer care team successfully resolves the issue.", "D) The customer care team successfully resolved the issue."],
+    "answer": "A"
+  },
+  {
+    "question": "Fill blank: I like bread made up of corn ..........",
+    "options": ["A) failure", "B) floor", "C) flour", "D) flower"],
+    "answer": "C"
+  },
+  {
+    "question": "Arrange sentences: A. He remembered her as she once was. B. He had not seen her for nearly 13 years. C. Mr. Satterthwaite went to meet her. D. And now he saw – a Frozen Lady.",
+    "options": ["A) CBAD", "B) ABCD", "C) DBAC", "D) DCBA"],
+    "answer": "A"
+  },
+  {
+    "question": "Passive voice: Gill scored 3 centuries in Tata IPL 2023.",
+    "options": ["A) 3 centuries had been scored by Gill...", "B) 3 centuries were scored by Gill...", "C) 3 centuries has been scored by Gill...", "D) 3 centuries were being scored by Gill..."],
+    "answer": "B"
+  },
+  {
+    "question": "Antonym of 'Insert'.",
+    "options": ["A) Remove", "B) Select", "C) Inject", "D) Inform"],
+    "answer": "A"
+  },
+  {
+    "question": "Synonym of 'Carcass'.",
+    "options": ["A) Scrap", "B) Corpse", "C) Prison", "D) Gale"],
+    "answer": "B"
+  },
+  {
+    "question": "Passage blank (1): Social media companies (1) ______ claim they promote democracy.",
+    "options": ["A) never", "B) don’t", "C) frequently", "D) seldom"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage blank (2): The assertion (2) ______ entirely unfounded.",
+    "options": ["A) cannot", "B) may not be", "C) should", "D) shall"],
+    "answer": "A"
+  },
+  {
+    "question": "Passage blank (3): Recent history shows how (3) ______ citizens have been mobilised.",
+    "options": ["A) neutral", "B) alien", "C) foreign", "D) common"],
+    "answer": "D"
+  },
+  {
+    "question": "Passage blank (4): Digital networks (4) ______ indispensable in bringing voices together.",
+    "options": ["A) can", "B) were", "C) that", "D) have been"],
+    "answer": "D"
+  },
+  {
+    "question": "Passage blank (5): Voices against social and political (5) ______.",
+    "options": ["A) democracy", "B) election", "C) justice", "D) injustice"],
+    "answer": "D"
+  }
+
+]

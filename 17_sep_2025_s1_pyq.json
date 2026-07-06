@@ -1,0 +1,505 @@
+[
+  {
+    "question": "A is the brother of B. C is the sister of B. D is the father of C. How is D related to A?",
+    "options": ["A) Father", "B) Uncle", "C) Brother", "D) Grandfather"],
+    "answer": "A"
+  },
+  {
+    "question": "Choose the address that is the same as: No. 44, Hillcrest Villas, Shimla, Himachal Pradesh-171001",
+    "options": ["A) Shimla, Uttarakhand-171001", "B) Shimla, Himachal Pradesh-171001", "C) Shimla, Punjab-171001", "D) Shimla, Delhi-171001"],
+    "answer": "B"
+  },
+  {
+    "question": "Statement I: The bank’s net profit increased significantly in the last quarter. Statement II: The bank implemented cost-cutting measures and improved loan recovery. Identify the relation.",
+    "options": ["A) I is cause, II effect", "B) II is cause, I effect", "C) Independent effects", "D) No relation"],
+    "answer": "B"
+  },
+  {
+    "question": "Equation incorrect: 18 + 6 × 4 – 12 ÷ 3 = 17. Which two signs should be interchanged?",
+    "options": ["A) + and ×", "B) × and ÷", "C) + and –", "D) – and ÷"],
+    "answer": "B"
+  },
+  {
+    "question": "Statements: J > K = L, M ≥ N < K, O < J < P, N > Q > R. Conclusions: I. P > M II. N < P. Which is true?",
+    "options": ["A) Only I", "B) Only II", "C) Neither I nor II", "D) Both I and II"],
+    "answer": "D"
+  },
+  {
+    "question": "Series: B E K, D G M, F I O, H K Q, ?",
+    "options": ["A) KSA", "B) JAS", "C) JMS", "D) KJS"],
+    "answer": "C"
+  },
+  {
+    "question": "What comes next: 3, 6, 18, 108, ?",
+    "options": ["A) 1290", "B) 1944", "C) 648", "D) 432"],
+    "answer": "B"
+  },
+  {
+    "question": "Series: 5, 9, 17, 33, 65, ?",
+    "options": ["A) 129", "B) 120", "C) 130", "D) 127"],
+    "answer": "A"
+  },
+  {
+    "question": "Statement: Govt announced reduction in LPG subsidies. Conclusions: I. Citizens will pay more. II. Govt has no money left.",
+    "options": ["A) Only I", "B) Only II", "C) Both I and II", "D) Neither"],
+    "answer": "A"
+  },
+  {
+    "question": "Statement: Renewable sources intermittent, need storage. Assumptions: I. Not continuous. II. High cost. III. Storage needed. Which implicit?",
+    "options": ["A) I and III", "B) II and III", "C) Only I", "D) All"],
+    "answer": "A"
+  },
+  {
+    "question": "Traffic violations decreased after speed cameras. Conclusions: I. Surveillance discourages rule-breaking. II. People respect rules voluntarily.",
+    "options": ["A) Only I", "B) Only II", "C) Both", "D) Neither"],
+    "answer": "A"
+  },
+  {
+    "question": "Which addresses identical: Vikram Singh 18B, Golden Heights, Moti Nagar, Delhi, 110011",
+    "options": ["A) 1 and 2", "B) 1 and 3", "C) 2 and 4", "D) 3 and 4"],
+    "answer": "B"
+  },
+  {
+    "question": "PLANET → EAPLNT. TARGET → ?",
+    "options": ["A) AGE TRT", "B) GAE TRT", "C) ERT AGT", "D) GEA TRT"],
+    "answer": "C"
+  },
+  {
+    "question": "Odd one out: Nehru, Indira Gandhi, Vajpayee, Patel, Modi, Rajiv Gandhi",
+    "options": ["A) Nehru", "B) Vajpayee", "C) Patel", "D) Modi"],
+    "answer": "C"
+  },
+  {
+    "question": "Pointing to boy: 'He is son of my wife’s sister’s husband.' Relation?",
+    "options": ["A) Son", "B) Nephew", "C) Brother-in-law", "D) Cousin"],
+    "answer": "B"
+  },
+  {
+    "question": "Series: MZM, PXK, SVI, ?",
+    "options": ["A) VTG", "B) USF", "C) WTG", "D) XRE"],
+    "answer": "A"
+  },
+  {
+    "question": "Odd one out: Alluvial Soil, Black Soil, Red Soil, Igneous Rock",
+    "options": ["A) Alluvial Soil", "B) Black Soil", "C) Red Soil", "D) Igneous Rock"],
+    "answer": "D"
+  },
+  {
+    "question": "Code: SUN → RTM. Code for MOON?",
+    "options": ["A) LNNP", "B) LNNM", "C) LNNO", "D) LMPM"],
+    "answer": "A"
+  },
+  {
+    "question": "25% of number = 15. Number?",
+    "options": ["A) 45", "B) 60", "C) 75", "D) 90"],
+    "answer": "B"
+  },
+  {
+    "question": "If 6*3=54, 8*2=48, then 5*4=?",
+    "options": ["A) 40", "B) 44", "C) 45", "D) 60"],
+    "answer": "C"
+  },
+  {
+    "question": "If 2@3=13, 3@4=25, then 4@5=?",
+    "options": ["A) 36", "B) 39", "C) 41", "D) 33"],
+    "answer": "C"
+  },
+  {
+    "question": "Mixture 30L milk:water=3:2. How much milk to make 4:1?",
+    "options": ["A) 51L", "B) 60L", "C) 30L", "D) 40L"],
+    "answer": "A"
+  },
+  {
+    "question": "Symbols: +÷, –×, ×–, ÷+. Value: 8 ÷ 2 × 3 + 18 – 6 = ?",
+    "options": ["A) 9", "B) 11", "C) 13", "D) 15"],
+    "answer": "C"
+  },
+  {
+    "question": "Rearrange letters: REPSA → ?",
+    "options": ["A) parse", "B) spear", "C) spare", "D) esper"],
+    "answer": "B"
+  },
+  {
+    "question": "If + = ÷, – = ×, ÷ = +, × = –; then 36 + 6 – 2 × 3 = ?",
+    "options": ["A) 6", "B) 15", "C) 13", "D) 9"],
+    "answer": "C"
+  },
+  {
+    "question": "In Ragavibodha, Pt. Somnath defined a raga through Devamaya svarupa (ethos). Which denotes its tonal structure?",
+    "options": ["A) Talanga", "B) Rupa", "C) Swarlakshana", "D) Jati"],
+    "answer": "C"
+  },
+  {
+    "question": "Which Mughal tomb deviates from the typical square 'hasht-bihisht' layout?",
+    "options": ["A) Humayun’s Tomb", "B) Akbar’s Tomb (Sikandra)", "C) Itimad-ud-Daulah", "D) Safdarjung’s Tomb"],
+    "answer": "B"
+  },
+  {
+    "question": "Harappan seals were made using locally found steatite and feature animal motifs with undeciphered script symbols. Which statements are correct?",
+    "options": ["A) Only 1", "B) Only 2", "C) Both 1 and 2", "D) Neither"],
+    "answer": "C"
+  },
+  {
+    "question": "The festival of Bhagoria begins seven days before which Hindu festival?",
+    "options": ["A) Diwali", "B) Holika Dahan", "C) Navratri", "D) Makar Sankranti"],
+    "answer": "B"
+  },
+  {
+    "question": "Which term is specifically associated with the javelin throw?",
+    "options": ["A) Glide", "B) Sector", "C) Vault", "D) Spin"],
+    "answer": "B"
+  },
+  {
+    "question": "Which dynasty minted the 'Dehliwal' coins in Delhi?",
+    "options": ["A) Gahadavalas", "B) Tomaras", "C) Khaljis", "D) Lodis"],
+    "answer": "B"
+  },
+  {
+    "question": "Charter Act, 1813 allocated funds for promotion of education. Which pair is correctly matched?",
+    "options": ["A) Charter Act, 1813 - Education funds", "B) Macaulay’s Minute, 1835 - Sanskrit learning", "C) Serampore Mission - Technical education", "D) Orientalist-Anglicist Debate - Charter Act 1833"],
+    "answer": "A"
+  },
+  {
+    "question": "Who won India’s first Paralympic medals in women’s 200m T12 and men’s javelin throw F41 at Paris 2024?",
+    "options": ["A) Simran (bronze, 200m T12) & Navdeep Singh (gold, javelin F41)", "B) Navdeep Singh (bronze, 200m T12) & Simran (gold, javelin F41)", "C) Simran (silver, 200m T12) & Navdeep Singh (gold, javelin F41)", "D) Navdeep Singh (gold, 200m T12) & Simran (bronze, javelin F41)"],
+    "answer": "A"
+  },
+  {
+    "question": "India’s approach to boundary demarcation with Myanmar amidst protests?",
+    "options": ["A) Invoked 1987 treaty & BIMSTEC arbitration", "B) Joint surveys & proposed Joint Boundary Working Group", "C) Halted fencing to avoid ASEAN disruptions", "D) Dismissed protests & assigned AFSPA tribunals"],
+    "answer": "B"
+  },
+  {
+    "question": "Author of 'School to Startup: Navigating the path of Entrepreneurship'?",
+    "options": ["A) Rohit Sinha", "B) Romila Thapar", "C) Bipin Chandra", "D) Shashi Tharoor"],
+    "answer": "A"
+  },
+  {
+    "question": "Where was the 4th KIO National Karate Championship held (26–29 March 2025)?",
+    "options": ["A) Delhi", "B) Ahmedabad", "C) Hyderabad", "D) Bengaluru"],
+    "answer": "B"
+  },
+  {
+    "question": "Inter-State Athletics Championships 2024: Which statements correct?",
+    "options": ["A) Only 1", "B) Only 2", "C) Both 1 and 2", "D) Neither"],
+    "answer": "A"
+  },
+  {
+    "question": "Minimum age required to contest Presidential election in India?",
+    "options": ["A) 35", "B) 30", "C) 25", "D) 40"],
+    "answer": "A"
+  },
+  {
+    "question": "Aerobic respiration: Glycolysis in mitochondria, Kreb’s cycle in matrix, oxygen final acceptor. Which correct?",
+    "options": ["A) 1 & 2", "B) 2 & 3", "C) 1 & 3", "D) All 1,2,3"],
+    "answer": "B"
+  },
+  {
+    "question": "Which Article empowers Parliament to create laws on State List subjects under national interest?",
+    "options": ["A) Article 249", "B) Article 253", "C) Article 248", "D) Article 254"],
+    "answer": "A"
+  },
+  {
+    "question": "Vilasini Natyam revived in which Indian state?",
+    "options": ["A) Tamil Nadu", "B) Karnataka", "C) Andhra Pradesh", "D) Kerala"],
+    "answer": "C"
+  },
+  {
+    "question": "Production Possibility Frontier (PPF) shows trade-offs and opportunity costs. Which statement correct?",
+    "options": ["A) Only Statement 1", "B) Only Statement 2", "C) Both", "D) Neither"],
+    "answer": "A"
+  },
+  {
+    "question": "2025 Index of Economic Freedom: Government Size evaluates?",
+    "options": ["A) Public Education Funding", "B) Government Spending Levels", "C) National Defence Expenditures", "D) Foreign Aid Contributions"],
+    "answer": "B"
+  },
+  {
+    "question": "Which Five-Year Plan focused on heavy industries?",
+    "options": ["A) First", "B) Second", "C) Third", "D) Fourth"],
+    "answer": "B"
+  },
+  {
+    "question": "Which NAFCC initiative improves micro-climate resilience via water harvesting?",
+    "options": ["A) Jal Urja Yojana", "B) Climate Resilient Watershed Programme", "C) Hariyali Mission", "D) Jal Mitra Scheme"],
+    "answer": "B"
+  },
+  {
+    "question": "Economic liberalisation mainly affects which sector?",
+    "options": ["A) Primary & Tertiary", "B) Primary & Secondary", "C) Secondary & Tertiary", "D) All sectors"],
+    "answer": "C"
+  },
+  {
+    "question": "Assertion: 1991 reforms boosted forex reserves. Reason: Liberalised trade policies increased exports & inflows. Which correct?",
+    "options": ["A) Both true, R explains A", "B) Both true, R not explanation", "C) A true, R false", "D) A false, R true"],
+    "answer": "A"
+  },
+  {
+    "question": "Match folk dance with song-theme: Panthi, Gotipua, Kalbelia, Tippani.",
+    "options": ["A) i-A, ii-B, iii-C, iv-D", "B) i-B, ii-A, iii-D, iv-C", "C) i-C, ii-B, iii-A, iv-D", "D) i-A, ii-C, iii-B, iv-D"],
+    "answer": "A"
+  },
+  {
+    "question": "Sixth Schedule applicable to Nagaland & Arunachal Pradesh? Empowers autonomous councils?",
+    "options": ["A) Only 1", "B) Only 2", "C) Both", "D) Neither"],
+    "answer": "B"
+  },
+  {
+    "question": "James Webb Space Telescope (JWST): Observes infrared, positioned at L2, carries coronagraph. Which correct?",
+    "options": ["A) 1 & 2", "B) 1 & 3", "C) 2 & 3", "D) All 1,2,3"],
+    "answer": "A"
+  },
+
+  {
+    "question": "If a+b=5 and ab=6, find (a³+b³)² – 9a²b²(a+b)².",
+    "options": ["A) –6875", "B) 6875", "C) –3876", "D) 3876"],
+    "answer": "A"
+  },
+  {
+    "question": "Given W:X=5:6, X:Y=3:7, Y:Z=8:9, find compound ratio W:X:Y:Z.",
+    "options": ["A) 20:24:56:63", "B) 5:6:7:9", "C) 5:6:14:9", "D) 20:24:42:63"],
+    "answer": "A"
+  },
+  {
+    "question": "Value of 6+6+6+... (infinite series).",
+    "options": ["A) 3", "B) 2", "C) 5", "D) 6"],
+    "answer": "B"
+  },
+  {
+    "question": "Vendor buys 7 shirts at price of 6. Sells each with 4% discount. Profit %?",
+    "options": ["A) 10%", "B) 11%", "C) 12%", "D) 13%"],
+    "answer": "C"
+  },
+  {
+    "question": "Pipe A fills in 16 min, Pipe B in 24 min. After 4 min, A doubles rate, B halves. More minutes to fill?",
+    "options": ["A) 4", "B) 5", "C) 6", "D) 7"],
+    "answer": "B"
+  },
+  {
+    "question": "Simplify: (12 ÷ 6 ÷ 3) + ?",
+    "options": ["A) 2+3", "B) 3+3", "C) 3+2/3", "D) 3+9"],
+    "answer": "C"
+  },
+  {
+    "question": "₹10000 lent in two parts, one at 7% SI, other at 12% SI. Annual interest ₹900. Sum at 12%?",
+    "options": ["A) ₹3500", "B) ₹4000", "C) ₹4500", "D) ₹5000"],
+    "answer": "B"
+  },
+  {
+    "question": "₹900 lent at rate R. After 9 months, ₹600 lent at 1.5R. Total SI after 1 year = ₹72. Find R.",
+    "options": ["A) 6.4%", "B) 4.5%", "C) 8.2%", "D) 5.6%"],
+    "answer": "B"
+  },
+  {
+    "question": "Flagpole shadow 10m, height 10√3 m. Sun’s elevation angle?",
+    "options": ["A) 30°", "B) 45°", "C) 60°", "D) 75°"],
+    "answer": "C"
+  },
+  {
+    "question": "Outer radius of hollow sphere=10 cm. Melted into 50 solid spheres radius 2 cm. Find inner radius.",
+    "options": ["A) 8.43 cm", "B) 7.48 cm", "C) 5.46 cm", "D) 6.44 cm"],
+    "answer": "A"
+  },
+  {
+    "question": "Volume of hemisphere = 4× curved surface area. Radius?",
+    "options": ["A) 12 cm", "B) 15 cm", "C) 16 cm", "D) 17 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "Minimum cuts to divide cuboid into 8 equal cuboids?",
+    "options": ["A) 2", "B) 3", "C) 5", "D) 4"],
+    "answer": "B"
+  },
+  {
+    "question": "Cone height tripled, radius halved. Volume change?",
+    "options": ["A) Doubles", "B) Three-fourths", "C) One-third", "D) Unchanged"],
+    "answer": "B"
+  },
+  {
+    "question": "If sinθ=12/13, θ∈(0,π/2). Find tanθ.",
+    "options": ["A) 9/16", "B) 25/9", "C) 12/5", "D) 16/9"],
+    "answer": "C"
+  },
+  {
+    "question": "If tanA=2, find tanA+cotA.",
+    "options": ["A) 5/2", "B) 3/2", "C) 1/2", "D) 7/2"],
+    "answer": "A"
+  },
+  {
+    "question": "Slope of line 2x+3y=6?",
+    "options": ["A) -2/3", "B) 3/2", "C) -3/2", "D) 2/3"],
+    "answer": "A"
+  },
+  {
+    "question": "Sector of circle radius 8 cm, angle 60°. Another sector angle 3π rad. Ratio of areas?",
+    "options": ["A) 2:3", "B) 1:2", "C) 1:1", "D) 1:3"],
+    "answer": "B"
+  },
+  {
+    "question": "Triangle can have:",
+    "options": ["A) Two right angles", "B) One obtuse & one right", "C) Only one right or one obtuse", "D) Three acute >60°"],
+    "answer": "C"
+  },
+  {
+    "question": "Line L is perpendicular bisector of AB(2,5),(8,-1). Y-intercept of L?",
+    "options": ["A) -3", "B) 2", "C) 3", "D) 5"],
+    "answer": "C"
+  },
+  {
+    "question": "Area of ΔABC=16 cm². Similar ΔDEF with sides twice. Area?",
+    "options": ["A) 32 cm²", "B) 48 cm²", "C) 64 cm²", "D) 80 cm²"],
+    "answer": "C"
+  },
+  {
+    "question": "443+353–533+159=?",
+    "options": ["A) -20659", "B) 0", "C) -18659", "D) 1"],
+    "answer": "B"
+  },
+  {
+    "question": "If 5sinA+cosA=4, find sin2A.",
+    "options": ["A) 1/4", "B) 5/18", "C) 7/8", "D) 9/16"],
+    "answer": "C"
+  },
+  {
+    "question": "From outside point P, tangents PA, PB drawn to circle. PA=12 cm. PB=?",
+    "options": ["A) 6 cm", "B) 10 cm", "C) 12 cm", "D) 24 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "Circle inscribed in right triangle legs 6 cm, 8 cm. Radius?",
+    "options": ["A) 2 cm", "B) 3 cm", "C) 4 cm", "D) 5 cm"],
+    "answer": "B"
+  },
+  {
+    "question": "If a=0.02, b=0.03, c=-0.05, a+b+c=0. Find (a³+b³+c³)/(3abc).",
+    "options": ["A) -1", "B) 0", "C) 1", "D) 2"],
+    "answer": "A"
+  },
+  {
+    "question": "Synonym of 'LUMINOUS'.",
+    "options": ["A) Dull", "B) Dim", "C) Opaque", "D) Radiant"],
+    "answer": "D"
+  },
+  {
+    "question": "Synonym of 'EXIGUOUS'.",
+    "options": ["A) Scanty", "B) Huge", "C) Excessive", "D) Abundant"],
+    "answer": "A"
+  },
+  {
+    "question": "Antonym of 'Abrogate'.",
+    "options": ["A) Abolish", "B) Revoke", "C) Uphold", "D) Annul"],
+    "answer": "C"
+  },
+  {
+    "question": "Meaning of idiom: 'To chew the cud of reflection'.",
+    "options": ["A) Eating slowly", "B) Daydreaming", "C) Pondering deeply", "D) Preparing for battle"],
+    "answer": "C"
+  },
+  {
+    "question": "Error in sentence: Rarely had the court encountered a petition... Which part contains error?",
+    "options": ["A) (a)", "B) (b)", "C) (c)", "D) No error"],
+    "answer": "B"
+  },
+  {
+    "question": "Correct spelling meaning 'sarcastic in a bitter way'.",
+    "options": ["A) Causticity", "B) Costicity", "C) Cawstic", "D) Caustisity"],
+    "answer": "A"
+  },
+  {
+    "question": "One word substitution: 'A person who supports change'.",
+    "options": ["A) Conservative", "B) Radical", "C) Reformer", "D) Constitutionalist"],
+    "answer": "B"
+  },
+  {
+    "question": "One word substitution: 'Extremely old-fashioned; before biblical flood'.",
+    "options": ["A) Tale", "B) Obsolete", "C) Antediluvian", "D) Medieval"],
+    "answer": "C"
+  },
+  {
+    "question": "The anthropologist’s findings were considered so controversial that they were initially ...............",
+    "options": ["A) disregarded", "B) celebrated", "C) acclaimed", "D) adopted"],
+    "answer": "A"
+  },
+  {
+    "question": "Error in sentence: The draft policy outlines that each employee must adhere... Which part contains error?",
+    "options": ["A) (a)", "B) (b)", "C) (c)", "D) (d)"],
+    "answer": "B"
+  },
+  {
+    "question": "Change to passive: They were showing the movie at 7 p.m.",
+    "options": ["A) The movie is shown at 7 p.m.", "B) The movie was shown at 7 p.m.", "C) The movie was being shown at 7 p.m.", "D) The movie has been shown at 7 p.m."],
+    "answer": "C"
+  },
+  {
+    "question": "Correct spelling meaning 'witty, clever and verbally skillful'.",
+    "options": ["A) Persiflage", "B) Persiphledge", "C) Pursiflage", "D) Persiflagee"],
+    "answer": "A"
+  },
+  {
+    "question": "Sentence containing homonym of 'simony'.",
+    "options": ["A) The preacher was accused of simony...", "B) The court equated indulgence-selling...", "C) The alchemist failed to explain simony...", "D) Simony was rampant in medieval courts."],
+    "answer": "C"
+  },
+  {
+    "question": "Convert passive to active: A decision has been taken to have the proposal reviewed by an external panel.",
+    "options": ["A) An external panel has reviewed...", "B) The proposal is being reviewed...", "C) They have decided to get the proposal reviewed...", "D) The proposal was reviewed..."],
+    "answer": "C"
+  },
+  {
+    "question": "Replace: She is confident to win the match.",
+    "options": ["A) of to win", "B) that she wins", "C) of winning the match", "D) on winning match"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage Q91: Tension regarding global adoption of Yoga?",
+    "options": ["A) Lack of flexibility", "B) Loss of philosophical essence", "C) Shortage of teachers", "D) Over-regulation by India"],
+    "answer": "B"
+  },
+  {
+    "question": "Passage Q92: Ayurvedic approach to disease?",
+    "options": ["A) Eradicating bacteria", "B) Synthetic drugs", "C) Restoring balance via lifestyle", "D) Targeting genetic mutations"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage Q93: Danger of state patronage of AYUSH?",
+    "options": ["A) High cost", "B) Rural unemployment", "C) Marginalization of knowledge holders", "D) Foreign investment dependence"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage Q94: Author’s stance on integrating traditional medicine?",
+    "options": ["A) Replace allopathy", "B) Modern science superior", "C) Integration possible with humility & standards", "D) Keep separate"],
+    "answer": "C"
+  },
+  {
+    "question": "Passage Q95: What is required for survival of Yoga & traditional medicine?",
+    "options": ["A) Blind pride", "B) Scientific rejection", "C) Dialogical integration", "D) Foreign validation only"],
+    "answer": "C"
+  },
+  {
+    "question": "Indirect speech: He said to me, 'You should work harder.'",
+    "options": ["A) He said me that I should work harder.", "B) He told me that I should work harder.", "C) He told me that you should work harder.", "D) He told that I should work harder."],
+    "answer": "B"
+  },
+  {
+    "question": "Indirect speech: The scientist said, 'We have been working on this project for months.'",
+    "options": ["A) They had been working on that project for months.", "B) They have been working on this project for months.", "C) They were working on that project.", "D) We had worked on this project."],
+    "answer": "A"
+  },
+  {
+    "question": "Direct speech: The diplomat said that only after the ceasefire would negotiations begin.",
+    "options": ["A) 'Negotiations begin only after the ceasefire,'", "B) 'Only after the ceasefire, negotiations would begin,'", "C) 'Only after the ceasefire will negotiations begin,'", "D) 'Negotiations would begin once ceasefire announced,'"],
+    "answer": "C"
+  },
+  {
+    "question": "Rearrange sentences: (a) Blueprint finalized... (b) Framework proposed... (c) Revisions made... (d) Execution begins.",
+    "options": ["A) b,c,a,d", "B) a,c,b,d", "C) c,b,a,d", "D) b,a,c,d"],
+    "answer": "A"
+  },
+  {
+  "question": "Rearrange the following sentences to form a coherent paragraph: (a) A central tenet of this approach is the concept of a 'class,' which acts as a blueprint for creating objects. (b) Object-Oriented Programming (OOP) is a programming paradigm based on the concept of 'objects,' which can contain data and code. (c) This allows a programmer to specify the structure and behavior of an object-oriented program. (d) The key advantage of this approach is that it models real-world entities, making complex systems easier to manage and debug.",
+  "options": ["A) (b), (a), (c), (d)", "B) (d), (c), (b), (a)", "C) (c), (a), (d), (b)", "D) (a), (b), (c), (d)"],
+  "answer": "A"
+}
+
+]
+

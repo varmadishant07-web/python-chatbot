@@ -1,0 +1,505 @@
+[
+  {
+    "question": "What will come in place of the question mark (?) in the following equation, if '+' and '–' are interchanged and '×' and '÷' are interchanged? 4515 × 5 – 431 ÷ 3 + 821 = ?",
+    "options": ["A) 1335", "B) 1775", "C) 1575", "D) 1375"],
+    "answer": "C"
+  },
+  {
+    "question": "31 is related to 152 by certain logic. Following the same logic, 47 is related to 168. To which of the following is 66 related?",
+    "options": ["A) 180", "B) 187", "C) 185", "D) 190"],
+    "answer": "C"
+  },
+  {
+    "question": "Six letters Q, Z, V, T, L and A are written on different faces of a dice. Two positions of this dice are shown. Find the letter on the face opposite to Q.",
+    "options": ["A) Z", "B) T", "C) V", "D) A"],
+    "answer": "B"
+  },
+  {
+    "question": "In the following number-pairs, the second number is obtained by applying certain mathematical operations to the first number. Select the number-pair that DOES NOT belong to this group.",
+    "options": ["A) 335 – 119", "B) 358 – 152", "C) 317 – 101", "D) 308 – 92"],
+    "answer": "B"
+  },
+  {
+    "question": "In a certain code language, 'NAME’ is written as 'FNBO' and 'NANO' is written as 'POBO’. How will 'NAIL’ be written?",
+    "options": ["A) MOBJ", "B) MJOB", "C) MOJB", "D) MJBO"],
+    "answer": "D"
+  },
+  {
+    "question": "Three of the following four word pairs are alike. Which word pair does NOT belong to the group?",
+    "options": ["A) Pentagon-5 sides", "B) Hexagon-8 sides", "C) Triangle-3 sides", "D) Square-4 sides"],
+    "answer": "B"
+  },
+  {
+    "question": "The position of how many letters will remain unchanged if each of the letters in the word ‘NIGHTMARES’ is re-arranged in alphabetical order?",
+    "options": ["A) One", "B) Four", "C) Two", "D) Three"],
+    "answer": "C"
+  },
+  {
+    "question": "What will come in the place of '?' if '+' and '–' are interchanged and '×' and '÷' are interchanged? 5 – 4 ÷ 9 + 80 × 10 = ?",
+    "options": ["A) 31", "B) 33", "C) 35", "D) 30"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the option in which the numbers share the same relationship as that shared by the given pair of numbers: (149, 213), (168, 232).",
+    "options": ["A) (162, 222)", "B) (153, 217)", "C) (137, 211)", "D) (144, 198)"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+    "options": ["A) r 9 3 n y", "B) y T f r 9 3 n", "C) 9 3 T", "D) 9 3 T f"],
+    "answer": "C"
+  },
+  {
+    "question": "MEK : NVP :: GYT : TBG :: JWH : ?",
+    "options": ["A) QDS", "B) PCR", "C) QDT", "D) PCS"],
+    "answer": "C"
+  },
+  {
+    "question": "Statements: No card is a parcel. All cards are envelopes. Some envelopes are bags. Conclusions: I. All envelopes can never be parcels. II. No card is a bag. III. At least some bags are postcards.",
+    "options": ["A) Only I follows", "B) Only II follows", "C) Only I and III follow", "D) Only II and III follow"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the correct mirror image of the given figure when the mirror is placed at MN.",
+    "options": ["A) b c F g I", "B) I c b", "C) I g", "D) I g"],
+    "answer": "B"
+  },
+  {
+    "question": "Identify the option figure that will logically complete the series.",
+    "options": ["A) Figure A", "B) Figure B", "C) Figure C", "D) Figure D"],
+    "answer": "A"
+  },
+  {
+    "question": "Which option will replace the question mark (?) in the series: UE88, VG84, WI80, XK76, ?",
+    "options": ["A) ZM72", "B) ZN71", "C) YN73", "D) YM72"],
+    "answer": "A"
+  },
+  {
+    "question": "Complete the series: L_P_QS_K_P_S_KP_Q_L_ _PQS",
+    "options": ["A) KPLPLQLSPK", "B) PKLPQPLSKP", "C) KPLPQQLPSK", "D) KPLPQLPSKP"],
+    "answer": "D"
+  },
+  {
+    "question": "Identify the figure that will logically complete the series.",
+    "options": ["A) B E A D C", "B) C D A B E", "C) D C A B E", "D) E A B C D"],
+    "answer": "B"
+  },
+  {
+    "question": "Six numbers 21, 22, 23, 24, 25 and 26 are written on different faces of a dice. Find the number on the face opposite to 24.",
+    "options": ["A) 26", "B) 25", "C) 22", "D) 21"],
+    "answer": "A"
+  },
+  {
+    "question": "How many triangles are there in the given figure?",
+    "options": ["A) 21", "B) 20", "C) 18", "D) 19"],
+    "answer": "A"
+  },
+  {
+    "question": "In a certain code language, ‘what where how’ is written as ‘aa dd ff’; ‘where there that’ is written as ‘dd zz pp’; ‘which what here’ is written as ‘ff kk ll’. How is ‘how’ written?",
+    "options": ["A) aa", "B) kk", "C) zz", "D) ff"],
+    "answer": "D"
+  },
+  {
+    "question": "Statements: Some tears are drops. Some drops are streams. All streams are rivers. Conclusions: I. All tears can never be rivers. II. Some drops are rivers. III. All tears being streams is a possibility.",
+    "options": ["A) Only I follows", "B) Both II and III follow", "C) Only III follows", "D) Both I and II follow"],
+    "answer": "B"
+  },
+  {
+    "question": "Which term will replace the question mark (?) in the series: YZUW, ?, QTQU, MQOT, INMS",
+    "options": ["A) UWSV", "B) UWVS", "C) USWV", "D) WUSV"],
+    "answer": "B"
+  },
+  {
+    "question": "In a certain code language: ‘A + B’ means ‘A is the mother of B’, ‘A – B’ means ‘A is the father of B’, ‘A $ B’ means ‘A is the son of B’, ‘A % B’ means ‘A is the sister of B’, ‘A / B’ means ‘A is the wife of B’, ‘A = B’ means ‘A is the brother of B’. Which of the following means A is the daughter of K?",
+    "options": ["A) i", "B) iii", "C) ii", "D) iv"],
+    "answer": "B"
+  },
+  {
+    "question": "19 is related to 209 following a certain logic. Following the same logic, 27 is related to 297. To which of the following is 61 related?",
+    "options": ["A) 653", "B) 600", "C) 571", "D) 671"],
+    "answer": "D"
+  },
+  {
+  "question": "Which of the following numbers will replace the question mark (?) in the given series: 1, 3, 10, 41, ?, 1237",
+  "options": ["A) 202", "B) 210", "C) 200", "D) 206"],
+  "answer": "B"
+},
+  {
+    "question": "In which year was Project Tiger launched in India?",
+    "options": ["A) 1973", "B) 1970", "C) 1972", "D) 1985"],
+    "answer": "A"
+  },
+  {
+    "question": "Lathmar Holi is primarily celebrated in the state of:",
+    "options": ["A) Karnataka", "B) Himachal Pradesh", "C) Arunachal Pradesh", "D) Uttar Pradesh"],
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following awards was won by Lata Mangeshkar in the year 2001?",
+    "options": ["A) Dadasaheb Phalke Award", "B) Padma Vibhushan", "C) Bharat Ratna", "D) Filmfare Lifetime Achievement Award"],
+    "answer": "C"
+  },
+  {
+    "question": "Details about Sudarshana lake is given in a rock inscription at Girnar (Junagarh), which was composed to record the achievements of the Shaka ruler _________.",
+    "options": ["A) Chashtana", "B) Rudradaman I", "C) Rudrasimha III", "D) Maues"],
+    "answer": "B"
+  },
+  {
+    "question": "___________ is an industry association and self-regulatory organisation (SRO) whose primary objective is to work towards the robust development of the microfinance sector.",
+    "options": ["A) NABARD", "B) Self-help Group Association", "C) Microfinance and Investments Regulatory Authority", "D) Microfinance Institutions Network"],
+    "answer": "D"
+  },
+  {
+    "question": "Which article has a similar provision to that of Article 32 and deals with writ jurisdiction?",
+    "options": ["A) Article 228", "B) Article 227", "C) Article 226", "D) Article 225"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following is NOT a condition for the President’s office in India?",
+    "options": ["A) He shall not hold any office of profit.", "B) The allowances shall not be diminished during his term of office.", "C) He shall not be entitled, without payment of rent, to use his official residence.", "D) He shall not be a member of either House of the Parliament."],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following statements best defines the monoecious?",
+    "options": ["A) A flower with gynoecium only", "B) A flower with androecium only", "C) A flower with both androecium and gynoecium", "D) A flower with dithecous"],
+    "answer": "C"
+  },
+  {
+    "question": "Mohan Veena player, Pandit Vishwa Mohan Bhatt won the ____________ Award in the year 1994.",
+    "options": ["A) Grammy", "B) Sangita Kalanidhi", "C) Oscar", "D) Sangeet Natak Akademi"],
+    "answer": "A"
+  },
+  {
+    "question": "Who is Union Minister of State (Independent Charge) for Science and Technology as of July 2023?",
+    "options": ["A) Dharmendra Pradhan", "B) Jitendra Singh", "C) Ashwini Vaishnaw", "D) Ramesh Pokhriyal"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following decomposition reactions is NOT a redox reaction?",
+    "options": ["A) Decomposition of sodium hydride", "B) Decomposition of calcium carbonate", "C) Decomposition of potassium chlorate", "D) Decomposition of dihydrogen monoxide"],
+    "answer": "B"
+  },
+  {
+    "question": "Who among the following has authored the play ‘Nil Darpan’?",
+    "options": ["A) Chittaranjan Das", "B) Motilal Nehru", "C) Dinabandhu Mitra", "D) Sarojini Naidu"],
+    "answer": "C"
+  },
+  {
+    "question": "Who among the following formed the Bihar Provincial Kisan Sabha in 1929?",
+    "options": ["A) Jayprakash Narayan", "B) JM Sengupta", "C) Kunwar Singh", "D) Swami Sahajanand Saraswati"],
+    "answer": "D"
+  },
+  {
+    "question": "Which plateaus are very fertile because they are rich in black soil that is very good for farming?",
+    "options": ["A) Deccan lava plateau", "B) African plateau", "C) Ethiopian plateau", "D) Katanga plateau"],
+    "answer": "A"
+  },
+  {
+    "question": "Which of the following is a correct order of basicity?",
+    "options": ["A) LiOH > NaOH > KOH > CsOH", "B) KOH > CsOH > NaOH > LiOH", "C) LiOH > KOH > CsOH > NaOH", "D) CsOH > KOH > NaOH > LiOH"],
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following pairs is INCORRECT regarding the grade of organisation and its example?",
+    "options": ["A) Cell-tissue grade organisation - Jellyfish", "B) Cellular grade organisation - Sycon", "C) Protoplasmic grade organisation - Paramecium", "D) Tissue-organ grade organisation - Euplectella"],
+    "answer": "A"
+  },
+  {
+    "question": "The head office of Board of Control for Cricket in India (BCCI) is located in ________.",
+    "options": ["A) Kolkata", "B) Chennai", "C) Mumbai", "D) New Delhi"],
+    "answer": "C"
+  },
+  {
+    "question": "When the analysis of population density is done by calculating it through net cultivated area, then the measure is termed as:",
+    "options": ["A) Net density", "B) Gross density", "C) Agricultural density", "D) Physiological density"],
+    "answer": "C"
+  },
+  {
+    "question": "Mahendravarman I was the ruler of which of the following dynasties?",
+    "options": ["A) Pallava", "B) Pandya", "C) Chalukya", "D) Chola"],
+    "answer": "A"
+  },
+  {
+    "question": "What challenge does foreign investment often face in India?",
+    "options": ["A) Excessive foreign competition", "B) Lack of skilled labour", "C) Lack of consumer base", "D) Inconsistent regulatory environment"],
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following states is the biggest producer of Pulses?",
+    "options": ["A) Bihar", "B) Madhya Pradesh", "C) Punjab", "D) Haryana"],
+    "answer": "B"
+  },
+  {
+    "question": "Who founded the Prarthana Samaj in Mumbai in 1867?",
+    "options": ["A) Gopal Krishna Gokhale", "B) Shri Ram Bajpai", "C) Atmaram Pandurang", "D) Ram Mohan Roy"],
+    "answer": "C"
+  },
+  {
+    "question": "Who is the Chief Minister of Tamil Nadu as of July 2023?",
+    "options": ["A) KN Nehru", "B) Pinarayi Vijayan", "C) M Yedurappa", "D) MK Stalin"],
+    "answer": "D"
+  },
+  {
+    "question": "In which city was the first golf club of India situated?",
+    "options": ["A) Kolkata", "B) Mysore", "C) Shimla", "D) Gulmarg"],
+    "answer": "A"
+  },
+  {
+    "question": "Which Indian among the following has his name in Time Magazine’s list of ‘100 most influential people of 2021’?",
+    "options": ["A) Amit Shah", "B) Narendra Modi", "C) Neeraj Chopra", "D) Virat Kohli"],
+    "answer": "C"
+  },
+  {
+    "question": "A grocer professes to sell rice at the cost price, but uses a fake weight of 870 g for 1 kg. Find his profit percentage (correct to two decimal places).",
+    "options": ["A) 11.11%", "B) 14.94%", "C) 15.11%", "D) 18.21%"],
+    "answer": "C"
+  },
+  {
+    "question": "The value of cos²29° + cos²61° is:",
+    "options": ["A) 3/2", "B) 2", "C) 0", "D) 1"],
+    "answer": "D"
+  },
+  {
+    "question": "In a circular race of 840 m, A and B start running in the same direction at the same time from the same point at the speeds of 6 m/s and 12 m/s, respectively. After how much time will they meet next?",
+    "options": ["A) 140 s", "B) 40 s", "C) 70 s", "D) 20 s"],
+    "answer": "C"
+  },
+  {
+    "question": "Let O be the centre of the circle and AB and CD are two parallel chords on the same side of the radius. OP ⟂ AB and OQ ⟂ CD. If AB = 10 cm, CD = 24 cm and PQ = 7 cm, then the diameter of the circle is equal to:",
+    "options": ["A) 24", "B) 13", "C) 12", "D) 26"],
+    "answer": "D"
+  },
+  {
+    "question": "Which of the following statements is sufficient to conclude that two triangles are congruent?",
+    "options": ["A) One side and one angle of both triangles are equal.", "B) Two equal sides and the same angle.", "C) Same area and same base.", "D) Same base and same height."],
+    "answer": "B"
+  },
+  {
+    "question": "The given table shows the percentage of marks obtained by three students in three subjects (History 175, Geography 200, Botany 125). Ram: 54,87,71; Mohan: 51,79,78; Shyam: 75,49,76. If minimum 105 marks are needed in History, how many students pass?",
+    "options": ["A) 2", "B) 3", "C) 1", "D) 0"],
+    "answer": "C"
+  },
+  {
+    "question": "Fill pipe P is 21 times faster than fill pipe Q. If Q can fill a cistern in 110 minutes, find the time it takes to fill the cistern when both pipes are opened together.",
+    "options": ["A) 3 minutes", "B) 5 minutes", "C) 4 minutes", "D) 6 minutes"],
+    "answer": "C"
+  },
+  {
+    "question": "The following table shows marks (out of 100) obtained by five students in five subjects. Who obtained 72% marks in all subjects together?",
+    "options": ["A) Rohit", "B) Tarun", "C) Mohit", "D) Sumit"],
+    "answer": "C"
+  },
+  {
+    "question": "R pays ₹100 to P with ₹5, ₹2 and ₹1 coins. The total number of coins used are 40. What is the number of ₹5 coins?",
+    "options": ["A) 13", "B) 17", "C) 16", "D) 18"],
+    "answer": "C"
+  },
+  {
+    "question": "The radii of two cones are in ratio 2:5 and their volumes in ratio 3:5. What is the ratio of their heights?",
+    "options": ["A) 13:11", "B) 4:11", "C) 11:15", "D) 15:4"],
+    "answer": "B"
+  },
+  {
+    "question": "Which of the following can be the value of k so that 217924k is divisible by 6?",
+    "options": ["A) 2", "B) 6", "C) 0", "D) 4"],
+    "answer": "C"
+  },
+  {
+    "question": "In an election, y% did not vote. 10% of votes cast were invalid. Candidate with 59.375% valid votes won by 2484 votes. Eligible voters = 16000. Find y.",
+    "options": ["A) 8", "B) 8.4", "C) 7.5", "D) 7.2"],
+    "answer": "C"
+  },
+  {
+    "question": "An article is marked at ₹550. If sold at 40% discount, SP becomes 10% more than CP. What is CP?",
+    "options": ["A) 330", "B) 220", "C) 300", "D) 200"],
+    "answer": "C"
+  },
+  {
+    "question": "If the sum of two sides of an equilateral triangle is 16 cm, find the third side.",
+    "options": ["A) Cannot be found", "B) 16 cm", "C) 4 cm", "D) 8 cm"],
+    "answer": "D"
+  },
+  {
+    "question": "Simplify 2(–9)/3x + x.",
+    "options": ["A) x – 9", "B) x + 9", "C) x – 3", "D) 2x – 9"],
+    "answer": "A"
+  },
+  {
+    "question": "Exam centres P,Q,R data given. In which year was the number of absentees second highest in total?",
+    "options": ["A) 2018", "B) 2019", "C) 2020", "D) 2017"],
+    "answer": "B"
+  },
+  {
+    "question": "Two circles radii 22 cm and 10 cm, distance between centres 37 cm. Find length of direct common tangent MQ.",
+    "options": ["A) 39 cm", "B) 29 cm", "C) 35 cm", "D) 25 cm"],
+    "answer": "C"
+  },
+  {
+    "question": "The value of sin²30 – sin²40 + sin²45 – sin²55 – sin²35 + sin²45 – sin²50 + sin²60 is:",
+    "options": ["A) 4", "B) 0", "C) 1", "D) 2"],
+    "answer": "B"
+  },
+  {
+    "question": "Average marks of boys = 75, girls = 80, overall = 78. Find ratio of boys:girls.",
+    "options": ["A) 1:3", "B) 2:3", "C) 1:2", "D) 3:4"],
+    "answer": "C"
+  },
+  {
+    "question": "Rajesh completed 17/27 of printing order in 34 days. In how many days did he complete the entire order?",
+    "options": ["A) 54", "B) 60", "C) 56", "D) 20"],
+    "answer": "C"
+  },
+  {
+    "question": "Simplify (x² + 15x + 75 + 125 – 25)/x.",
+    "options": ["A) x² + 5x + 25", "B) x² – 25", "C) x² + 10x + 25", "D) x² + 25"],
+    "answer": "C"
+  },
+  {
+    "question": "If cosec θ = 5/3, evaluate (sec²θ –1) × cot²θ × (1 + cot²θ).",
+    "options": ["A) 9/16", "B) 25/9", "C) 25/16", "D) 4/5"],
+    "answer": "C"
+  },
+  {
+    "question": "Which of the following can be the value of k if (88×8 – 33) ÷ (6 – 75) = k?",
+    "options": ["A) 2,7", "B) 4,7", "C) 3,10", "D) 1,10"],
+    "answer": "B"
+  },
+  {
+    "question": "Table of marks of 7 students in 6 subjects given. If someone secured all highest scores, what would be overall percentage?",
+    "options": ["A) 90.5%", "B) 91.16%", "C) 95.16%", "D) 95%"],
+    "answer": "C"
+  },
+  {
+  "question": "Mohan borrows a sum of ₹4,22,092 at the rate of 20% per annum simple interest. At the end of the first year, he repays ₹21,679 towards return of principal amount borrowed. If Mohan clears all pending dues at the end of the second year, including interest payment that accrued during the first year, how much does he pay (in ₹) at the end of the second year?",
+  "options": ["A) 561347", "B) 564914", "C) 558380", "D) 556367"],
+  "answer": "B"
+},
+
+  {
+    "question": "Select the most appropriate synonym of the given word: Fatal",
+    "options": ["A) Additional", "B) Easy", "C) Deadly", "D) Jovial"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the option that expresses the given sentence in active voice: Lovely tunes are composed by Domnica.",
+    "options": ["A) Domnica composes tunes lovely.", "B) Domnica will compose lovely tunes.", "C) Domnica composes lovely tunes.", "D) Domnica composed lovely tunes."],
+    "answer": "C"
+  },
+  {
+    "question": "Select the option that expresses the opposite meaning of the underlined word: The explosive used is of my own formulation, and I can vouch for its efficiency.",
+    "options": ["A) Invalidate", "B) Maintain", "C) Witness", "D) Certify"],
+    "answer": "A"
+  },
+  {
+    "question": "Identify the segment that contains an error: Mr. Abhilash and his family / have received / no informations / about the incident.",
+    "options": ["A) about the incident.", "B) Mr. Abhilash and his family", "C) have received", "D) no informations"],
+    "answer": "D"
+  },
+  {
+    "question": "Select the most appropriate synonym of the given word: Toxic",
+    "options": ["A) Lethal", "B) Licit", "C) Laudatory", "D) Lanky"],
+    "answer": "A"
+  },
+  {
+    "question": "Select the word which means the same as the group of words given: Unit of weight for precious stones",
+    "options": ["A) Pure", "B) Accurate", "C) Reliable", "D) Carat"],
+    "answer": "D"
+  },
+  {
+    "question": "She is proficient in speaking many languages. Select the one-word substitute.",
+    "options": ["A) Heterolinguistic", "B) Bilingual", "C) Multilingual", "D) Monolithic"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the option that expresses the given sentence in passive voice: Ishika saw the tiger in the forest.",
+    "options": ["A) The tiger saw by Ishika in the forest.", "B) The tiger sees Ishika in the forest.", "C) The tiger was seen by Ishika in the forest.", "D) The tiger was seen by the forest in Ishika."],
+    "answer": "C"
+  },
+  {
+    "question": "A person who likes to argue about anything.",
+    "options": ["A) Veracious", "B) Reticent", "C) Contentious", "D) Coward"],
+    "answer": "C"
+  },
+  {
+    "question": "‘Spy Family’ is a graphic novel that is a narrative work in which the story is conveyed using uninterrupted art in a traditional comics format. Select the correct substitute.",
+    "options": ["A) sedimental art in a traditional", "B) longitudinal art in a traditional", "C) existential art in a traditional", "D) sequential art in a traditional"],
+    "answer": "D"
+  },
+  {
+    "question": "Identify the segment that contains a grammatical error: My brother performed / extremely good / in the class test / held yesterday.",
+    "options": ["A) held yesterday", "B) extremely good", "C) in the class test", "D) My brother performed"],
+    "answer": "B"
+  },
+  {
+    "question": "Select the INCORRECTLY spelt word.",
+    "options": ["A) Bureaucracy", "B) Embarrass", "C) Connoisseur", "D) Relevent"],
+    "answer": "D"
+  },
+  {
+    "question": "Select the most appropriate synonym to replace the underlined word: No altruistic act is truly sincere.",
+    "options": ["A) phenomenal", "B) phonotypical", "C) philanthropic", "D) phantasmal"],
+    "answer": "C"
+  },
+  {
+    "question": "Select the most appropriate synonym of the given word: Innuendo",
+    "options": ["A) Crude", "B) Prose", "C) Ragged", "D) Insinuation"],
+    "answer": "D"
+  },
+  {
+    "question": "Vinod had a ________ escape in the car accident.",
+    "options": ["A) comfortable", "B) full", "C) narrow", "D) wide"],
+    "answer": "C"
+  },
+  {
+    "question": "A short interesting story about a real person or event.",
+    "options": ["A) Anecdote", "B) Sketch", "C) Poem", "D) Narrative"],
+    "answer": "A"
+  },
+  {
+    "question": "We’d better watch our step and not give him any excuse to harass us further. Select synonym of harass.",
+    "options": ["A) betray", "B) intimidate", "C) relish", "D) soothe"],
+    "answer": "B"
+  },
+  {
+    "question": "To have bigger fish to fry.",
+    "options": ["A) To have bigger things to take care of than the menial task at hand", "B) To take calculated risks", "C) To know different kinds of fishing techniques", "D) To have an interest in cooking"],
+    "answer": "A"
+  },
+  {
+    "question": "Identify the INCORRECTLY spelt word: After the recapture (A) of Tololing and the adjacent features, evacting (B) the enemy from this well-fortified (C) position became a priority (D).",
+    "options": ["A) B", "B) D", "C) C", "D) A"],
+    "answer": "A"
+  },
+  {
+    "question": "She has been studying for two o’clock. Select the correct substitute.",
+    "options": ["A) study from two o’clock", "B) studying since two o’clock", "C) studying two o’clock", "D) study for two o’clock"],
+    "answer": "B"
+  },
+  {
+    "question": "Blank (1): There is a saying that coming events cast their shadows before. (1) ________",
+    "options": ["A) Therefore", "B) Furthermore", "C) Moreover", "D) However"],
+    "answer": "D"
+  },
+  {
+    "question": "Blank (2): Something can happen within a second, and one may not (2) ________ it.",
+    "options": ["A) rescind", "B) foresee", "C) legalise", "D) affect"],
+    "answer": "B"
+  },
+  {
+    "question": "Blank (3): Some instances show that predictions based on certain signs have gone wrong. (3) ________",
+    "options": ["A) Therefore", "B) Moreover", "C) However", "D) Nevertheless"],
+    "answer": "C"
+  },
+  {
+    "question": "Blank (4): Some unnatural calamities that are likely to appear may forecast their shadows by some bad omens. (4) ________",
+    "options": ["A) Therefore", "B) Secondly", "C) Besides", "D) Despite"],
+    "answer": "C"
+  },
+  {
+    "question": "Blank (5): We should not completely cancel out the possibilities that animals can sense certain unnatural happenings. (5) ________",
+    "options": ["A) Therefore", "B) However", "C) Nevertheless", "D) Moreover"],
+    "answer": "C"
+  }
+
+
+]
