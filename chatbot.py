@@ -22,7 +22,7 @@ def number():
 
 def run_quiz(filename):
     try:
-        with open(filename, "r", encoding="utf-8") as f:   # ✅ added encoding
+        with open(filename, "r", encoding="utf-8") as f: 
             questions = json.load(f)
     except FileNotFoundError:
         print("❌ Quiz file not found!")
@@ -119,8 +119,7 @@ while True:
         inp2 = input("ENTER MONTH : ").lower()
         inps = input("ENTER YEAR : ")
         inpe = input("ENTER SHIFT : ")
-
-        # Map inputs to filenames
+        
         if inpu == "12" and inp2 == "sep" and inps == "2025" and inpe == "1":
             run_quiz("12_sep_shift1_25_pyq.json")
         elif inpu == "9" and inp2 == "sep" and inps == "2024" and inpe == "1":
